@@ -1,0 +1,926 @@
+{
+  "timestamp_utc": "2026-12-28T12:59:51.675694+00:00",
+  "partial": false,
+  "mode": "hybrid_rerank",
+  "generator_model": "gemini-3.5-flash-lite",
+  "judge_model": "gemini-3.5-flash-lite",
+  "embed_model": "BAAI/bge-m3",
+  "total_evaluated": 30,
+  "deterministic_metrics": {
+    "refusal_accuracy": 1.0,
+    "unans_refused_count": 6,
+    "unans_total": 6,
+    "answer_rate": 0.9583,
+    "ans_answered_count": 23,
+    "ans_total": 24,
+    "language_match_accuracy": 1.0,
+    "lang_ok_count": 30,
+    "lang_total": 30,
+    "citation_presence_rate": 1.0,
+    "citation_validity_rate": 1.0,
+    "citation_all_valid_answers": 22,
+    "valid_citation_tags": 56,
+    "total_citation_tags": 56
+  },
+  "ragas_metrics": {
+    "overall": {
+      "faithfulness": 1.0,
+      "faithfulness_n": 23,
+      "answer_relevancy": 0.7977,
+      "answer_relevancy_n": 24,
+      "context_precision": 0.8217,
+      "context_precision_n": 23
+    },
+    "per_category": {
+      "cross_lingual_de_en": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7742,
+        "context_precision": 0.8364
+      },
+      "en_to_en": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8213,
+        "context_precision": 0.8083
+      }
+    }
+  },
+  "details": [
+    {
+      "id": "uni_en_01",
+      "question": "Is a Medium of Instruction (MOI) certificate or university letter accepted as proof of English proficiency for Saarland University M.Sc. DSAI?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "No, a Medium of Instruction (MOI) or university letter is not accepted as proof of English proficiency for Saarland University M.Sc. DSAI [saarland_dsai_guide.pdf, p. 2].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p1",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.954,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_02",
+      "question": "What are the minimum CGPA and class rank requirements for admission to Saarland University M.Sc. DSAI?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "The minimum cumulative undergraduate GPA requirement is 75% or 3.00/4.00, alongside a ranking in the top 10% of the graduating class [saarland_dsai_guide.pdf, p. 2].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.6631,
+        "context_precision": 0.5
+      }
+    },
+    {
+      "id": "uni_en_03",
+      "question": "Can an industrial internship at Saarland University M.Sc. DSAI be approved retroactively, and how many ECTS credits does it carry?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "An industrial internship cannot be approved retroactively; Examination Board approval must be obtained before starting [saarland_dsai_guide.pdf, p. 3]. It carries a maximum of 6 ECTS and is ungraded [saarland_dsai_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p3"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8495,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_04",
+      "question": "Who is the Examinations Office contact person for M.Sc. DSAI at Saarland University and who chairs the DSAI Examination Board?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "The Examinations Office contact person for M.Sc. DSAI is Silke Lorang [saarland_dsai_guide.pdf, p. 4]. \n\nThe DSAI Examination Board is chaired by Prof. Ingmar Weber [saarland_dsai_guide.pdf, p. 4].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8648,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_05",
+      "question": "What are the accepted English C1 test scores for TU Darmstadt M.Sc. Artificial Intelligence and Machine Learning?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "Based on the provided document, the mandatory English C1 proof for the TU Darmstadt M.Sc. Artificial Intelligence and Machine Learning programme includes the following accepted test scores and qualifications:\n\n* IELTS ≥ 7.0 [tu_darmstadt_aiml_guide.pdf, p. 2]\n* TOEFL iBT ≥ 95 [tu_darmstadt_aiml_guide.pdf, p. 2]\n* TOEFL Paper ≥ 550 [tu_darmstadt_aiml_guide.pdf, p. 2]\n* TOEFL CBT ≥ 213 [tu_darmstadt_aiml_guide.pdf, p. 2]\n* UNIcert III [tu_darmstadt_aiml_guide.pdf, p. 2]\n* CEFR C1 / equivalent [tu_darmstadt_aiml_guide.pdf, p. 2]",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 6,
+        "valid_citations": 6,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9641,
+        "context_precision": 0.2
+      }
+    },
+    {
+      "id": "uni_en_06",
+      "question": "What is the maximum amount of conditional coursework (Auflagen) allowed for TU Darmstadt M.Sc. AI & ML, and how many exam attempts are permitted per condition?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "For TU Darmstadt's M.Sc. AI & ML, missing competencies of up to 30 CP may be granted via remedial coursework (Auflagen) [tu_darmstadt_aiml_guide.pdf, p. 2]. \n\nA strict rule allows only 2 attempts per condition (no second repeat §31 APB and no oral supplementary exam §32 APB) [tu_darmstadt_aiml_guide.pdf, p. 2].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p3",
+        "rwth_data_science_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7956,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_07",
+      "question": "What happens if a TU Darmstadt M.Sc. AI & ML student earns fewer than 20 CP by the end of semester 2?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "If an M.Sc. AI & ML student earns fewer than 20 CP by the end of semester 2, it triggers an obligatory advisory interview (which is extended for part-time study) [tu_darmstadt_aiml_guide.pdf, p. 3]. If this interview is skipped, it triggers a TUCaN blocker and automatic deregistration from all exams [tu_darmstadt_aiml_guide.pdf, p. 3]. After attending the interview, the student must actively submit the Reactivation of Examination Registrations form [tu_darmstadt_aiml_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p1",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p3"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 3,
+        "valid_citations": 3,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8376,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_08",
+      "question": "How many times can a student take an oral supplementary exam (mEP) in TU Darmstadt M.Sc. AI & ML, and does changing the PO grant a second one?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "Based on the provided document, an oral supplementary exam (mEP) is permitted once per degree programme [tu_darmstadt_aiml_guide.pdf, p. 4]. Changing the PO does not grant a second mEP [tu_darmstadt_aiml_guide.pdf, p. 4].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7472,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_09",
+      "question": "What are the mandatory GRE General Test thresholds and the maximum conditional coursework (Auflagen) cap for RWTH Aachen M.Sc. Data Science?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "Based on the provided documents, the mandatory GRE General Test thresholds for non-EU/EEA applicants are:\n* GRE-QR > 75th percentile (top 25%) [rwth_data_science_guide.pdf, p. 2]\n* GRE-VR > 15th percentile (top 85%) [rwth_data_science_guide.pdf, p. 2]\n* GRE-AW ≥ 3.5 [rwth_data_science_guide.pdf, p. 2]\n\nThe strict cap for conditional coursework (*Auflagen*) is that admission is denied if the conditions exceed 12 CP [rwth_data_science_guide.pdf, p. 1] [rwth_data_science_guide.pdf, p. 2].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 5,
+        "valid_citations": 5,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.6889,
+        "context_precision": 0.5
+      }
+    },
+    {
+      "id": "uni_en_10",
+      "question": "What are the Non-EU and EU/DE application deadlines for Winter and Summer semesters in RWTH Aachen M.Sc. Data Science?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "Based on the provided document, the application deadlines for the Master’s program at RWTH Aachen are as follows:\n\n* **Winter Intake:** \n  * Non-EU: December 1 – March 1 [rwth_data_science_guide.pdf, p. 2]\n  * EU/DE: May 1 – July 15 [rwth_data_science_guide.pdf, p. 2]\n* **Summer Intake:** \n  * Non-EU: June 1 – September 1 [rwth_data_science_guide.pdf, p. 2]\n  * EU/DE: December 1 – January 15 [rwth_data_science_guide.pdf, p. 2]",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p3",
+        "rwth_data_science_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 4,
+        "valid_citations": 4,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7868,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_en_11",
+      "question": "How many credit points and which mandatory module are required before registering the Master's thesis in RWTH Aachen M.Sc. Data Science?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "To register the Master's thesis in the RWTH Aachen M.Sc. Data Science program, a student is required to have earned 60 credit points (CP) plus the mandatory “Academic Integrity” module [rwth_data_science_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p3",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9773,
+        "context_precision": 0.5
+      }
+    },
+    {
+      "id": "uni_en_12",
+      "question": "What grades are required to graduate 'With Distinction' at RWTH Aachen M.Sc. Data Science, and how is the overall GPA rounded?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "To graduate \"With Distinction\", the requirements are a Thesis grade of 1.0 and an overall grade of $\\le 1.3$ [rwth_data_science_guide.pdf, p. 3]. The overall GPA is truncated (not rounded) after the 1st decimal place [rwth_data_science_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p3",
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7263,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_01",
+      "question": "Welche Bewerbungsfristen (regulär und Early-Action) gelten für das Winter- und Sommersemester im M.Sc. DSAI an der Universität des Saarlandes?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Basierend auf den bereitgestellten Dokumenten gelten für den M.Sc. DSAI an der Universität des Saarlandes folgende Bewerbungsfristen:\n\n* **Wintersemester (Vorlesungsbeginn Mitte Oktober):**\n  * Reguläre Frist: 15. Mai [saarland_dsai_guide.pdf, p. 3]\n  * Early-Action-Frist: 15. November (des Vorjahres) [saarland_dsai_guide.pdf, p. 3]\n\n* **Sommersemester (Vorlesungsbeginn Mitte April):**\n  * Reguläre Frist: 15. November [saarland_dsai_guide.pdf, p. 3]\n  * Early-Action-Frist: 15. Mai (des Vorjahres) [saarland_dsai_guide.pdf, p. 3]",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 4,
+        "valid_citations": 4,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8952,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_02",
+      "question": "Wer benötigt für den M.Sc. DSAI an der Universität des Saarlandes einen GRE General Test oder GATE, und zählen GRE Subject Tests?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Für den M.Sc. DSAI an der Universität des Saarlandes ist der GRE General Test oder GATE für Bewerber erforderlich, die keinen Abschluss aus dem EHEA-Raum (Europäischer Hochschulraum), der Schweiz oder dem Vereinigten Königreich besitzen [saarland_dsai_guide.pdf, p. 2]. \n\nGRE Subject Tests zählen nicht (sie werden nicht angerechnet) [saarland_dsai_guide.pdf, p. 2].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7288,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_03",
+      "question": "Bis wann muss ein ärztliches Attest bei krankheitsbedingtem Prüfungsrücktritt im M.Sc. DSAI an der Universität des Saarlandes vorliegen?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Ein originales ärztliches Attest (oder eine Arbeitsunfähigkeitsbescheinigung) muss bei einer Erkrankung innerhalb von 3 Arbeitstagen beim Prüfungsausschuss (Examination Board) vorliegen [saarland_dsai_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7017,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_04",
+      "question": "Darf man im M.Sc. DSAI an der Universität des Saarlandes eigene frühere Publikationen in der Masterarbeit wiederverwenden?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Ja, die Wiederverwendung eigener früherer Publikationen in einer Masterarbeit ist im M.Sc. DSAI an der Universität des Saarlandes gestattet, sofern dies klar deklariert wird [saarland_dsai_guide.pdf, p. 4]. Bei gemeinschaftlichen Arbeiten (multi-author work) ist zudem eine explizite Erklärung zum Beitrag erforderlich [saarland_dsai_guide.pdf, p. 4].",
+      "retrieved_pages": [
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p4",
+        "saarland_dsai_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9774,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_05",
+      "question": "Auf wie viele Masterstudiengänge der Informatik (AI & ML, Computer Science, IT Security) darf man sich pro Bewerbungszeitraum an der TU Darmstadt bewerben?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Gemäß dem One-Programme-Rule dürfen sich Bewerber pro Bewerbungszeitraum an der TU Darmstadt auf nur **einen** der folgenden Studiengänge bewerben: M.Sc. AI & ML, M.Sc. Computer Science oder M.Sc. IT Security [tu_darmstadt_aiml_guide.pdf, p. 2].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7986,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_06",
+      "question": "Wann finden die Bewerbungszeiträume (Ausschlussfristen) und die schriftliche Aufnahmeprüfung vor Ort für den M.Sc. AI & ML an der TU Darmstadt statt?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Die Bewerbungszeiträume (Ausschlussfristen) und die Termine für die schriftliche Aufnahmeprüfung vor Ort für den M.Sc. AI & ML an der TU Darmstadt sind wie folgt:\n\n* **Wintersemester:**\n  * **Bewerbungsfenster (Ausschlussfrist):** 1. Juni – 15. Juli (harte Frist; verspätete Bewerbungen sind ausgeschlossen) [tu_darmstadt_aiml_guide.pdf, p. 3].\n  * **Schriftliche Aufnahmeprüfung vor Ort:** Üblicherweise in der ersten Septemberwoche (auf dem Campus in Darmstadt) [tu_darmstadt_aiml_guide.pdf, p. 3].\n\n* **Sommersemester:**\n  * **Bewerbungsfenster (Ausschlussfrist):** 1. Dezember – 15. Januar (harte Frist; verspätete Bewerbungen sind ausgeschlossen) [tu_darmstadt_aiml_guide.pdf, p. 3].\n  * **Schriftliche Aufnahmeprüfung vor Ort:** Üblicherweise in der ersten Märzwoche (auf dem Campus in Darmstadt) [tu_darmstadt_aiml_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p1",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 4,
+        "valid_citations": 4,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9598,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_07",
+      "question": "Wie viele Leistungspunkte (CP) und wie viele Wochen Bearbeitungszeit umfasst die Masterarbeit im M.Sc. AI & ML an der TU Darmstadt?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Die Masterarbeit im M.Sc. AI & ML an der TU Darmstadt umfasst 30 CP und eine Bearbeitungszeit von 26 Wochen [tu_darmstadt_aiml_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p3"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9128,
+        "context_precision": 0.7
+      }
+    },
+    {
+      "id": "uni_de_08",
+      "question": "Wie werden ausländische Noten bei der Anerkennung im Fachbereich Informatik (FB 20) der TU Darmstadt umgerechnet, und wie oft darf die Masterarbeit wiederholt werden?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Ausländische Noten werden über die bayerische Formel umgerechnet (oder für FB 20 unausgefüllt gelassen, damit sie diese berechnen) [tu_darmstadt_aiml_guide.pdf, p. 4]. \n\nDie Masterarbeit darf nur einmal wiederholt werden [tu_darmstadt_aiml_guide.pdf, p. 4].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p1",
+        "tu_darmstadt_aiml_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8315,
+        "context_precision": 0.0
+      }
+    },
+    {
+      "id": "uni_de_09",
+      "question": "Welche Englisch-Sprachnachweise auf B2-Niveau werden für den M.Sc. Data Science an der RWTH Aachen akzeptiert?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Ich konnte die Antwort auf diese Frage in den bereitgestellten Dokumenten nicht finden.",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p1",
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": 0.0,
+        "context_precision": null,
+        "note": "skipped_judge_due_to_refusal"
+      }
+    },
+    {
+      "id": "uni_de_10",
+      "question": "Wie viele Wiederholungsversuche gibt es bei Prüfungen an der RWTH Aachen und wann ist eine mündliche Ergänzungsprüfung möglich?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "An der RWTH Aachen gibt es bis zu 2 Wiederholungsversuche pro nicht bestandener Prüfung (insgesamt 3 Versuche) [rwth_data_science_guide.pdf, p. 3]. \n\nEine mündliche Ergänzungsprüfung ist nach dem Nichtbestehen des 2. Wiederholungsversuchs einer schriftlichen Prüfung (Note 5,0) möglich [rwth_data_science_guide.pdf, p. 3]. Hierfür muss bis zum Ende der Einsichtnahme in die Prüfung ein entsprechender Antrag gestellt werden [rwth_data_science_guide.pdf, p. 3]. Die mündliche Ergänzungsprüfung wird lediglich mit „bestanden“ (4,0) oder „nicht bestanden“ (5,0) bewertet [rwth_data_science_guide.pdf, p. 3]. Sie ist bei Betrug (cheating) oder unentschuldigtem Fernbleiben (unexcused absence) ausgeschlossen [rwth_data_science_guide.pdf, p. 3].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p3",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 5,
+        "valid_citations": 5,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9476,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_de_11",
+      "question": "Bis wann kann man sich an der RWTH Aachen regulär von Prüfungen abmelden und wie lange müssen Original-Atteste aufbewahrt werden?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "An der RWTH Aachen kann man sich regulär bis zu 3 Werktage vor der Prüfung abmelden [rwth_data_science_guide.pdf, p. 3]. \n\nOriginal-Atteste (ärztliche Bescheinigungen, die bis zum 3. Werktag nach der Prüfung eingereicht werden müssen) müssen bis zum Studienabschluss aufbewahrt werden, da das Zentralprüfungsamt (ZPA) oder der Prüfungsausschuss verlangen kann, dass die Originale innerhalb von 14 Tagen vorgelegt werden [rwth_data_science_guide.pdf, p. 2, 3].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p3",
+        "rwth_data_science_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p3",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 1,
+        "has_citation": true,
+        "all_valid": false
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9449,
+        "context_precision": 0.5
+      }
+    },
+    {
+      "id": "uni_de_12",
+      "question": "Welche Sprachfassung der RWTH-Prüfungsordnungen ist rechtlich verbindlich und welche Ordnung hat im Konfliktfall Vorrang?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Laut den offiziellen Bekanntmachungen sind nur die deutschen Originale, die in RWTHs Amtlichen Bekanntmachungen veröffentlicht wurden, rechtlich verbindlich [rwth_data_science_guide.pdf, p. 1]. Im Konfliktfall zwischen den Programmspezifischen Prüfungsordnungen und den Allgemeinen Prüfungsordnungen (GER 2026/085) hat die GER Vorrang (§1(1)) [rwth_data_science_guide.pdf, p. 1].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p1",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p3",
+        "saarland_dsai_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.5924,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "uni_trap_01",
+      "question": "What exact minimum GRE Quantitative score is required to be exempt from the TU Darmstadt M.Sc. AI & ML Entrance Exam?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "I could not find the answer to this question in the provided documents.",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    },
+    {
+      "id": "uni_trap_02",
+      "question": "By what exact deadline must Indian applicants submit their APS certificate for RWTH Aachen M.Sc. Data Science?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "I could not find the answer to this question in the provided documents. The excerpts explicitly note that RWTH's APS certificate timing and requirement for Indian degrees is \"not stated in the uploaded RWTHPDFs\" and is marked as unverified [rwth_data_science_guide.pdf, p. 2] [rwth_data_science_guide.pdf, p. 4].",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p1"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": null
+    },
+    {
+      "id": "uni_trap_03",
+      "question": "Does TU Darmstadt M.Sc. AI & ML accept an English Medium of Instruction (MOI) letter instead of IELTS or TOEFL?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "I could not find the answer to this question in the provided documents.",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p1",
+        "saarland_dsai_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    },
+    {
+      "id": "uni_trap_04",
+      "question": "Wie hoch sind die Studiengebühren pro Semester für Nicht-EU-Studierende im M.Sc. Data Science an der RWTH Aachen?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "Ich konnte die Antwort auf diese Frage in den bereitgestellten Dokumenten nicht finden.",
+      "retrieved_pages": [
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p2",
+        "rwth_data_science_guide.pdf:p4",
+        "rwth_data_science_guide.pdf:p1",
+        "rwth_data_science_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    },
+    {
+      "id": "uni_trap_05",
+      "question": "Welche genaue Mindestpunktzahl im GATE-Test ist für die Befreiung von der Aufnahmeprüfung im M.Sc. AI & ML an der TU Darmstadt erforderlich?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "Ich konnte die Antwort auf diese Frage in den bereitgestellten Dokumenten nicht finden. Die genauen Mindestpunktzahlen für GRE oder GATE zur Befreiung von der Aufnahmeprüfung sind in den hochgeladenen Dokumenten nicht enthalten [tu_darmstadt_aiml_guide.pdf, p. 4].",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": null
+    },
+    {
+      "id": "uni_trap_06",
+      "question": "Welchen Notendurchschnitt (NC) verlangt die TU München (TUM) für den Masterstudiengang Informatik?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "Ich konnte die Antwort auf diese Frage in den bereitgestellten Dokumenten nicht finden.",
+      "retrieved_pages": [
+        "tu_darmstadt_aiml_guide.pdf:p4",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2",
+        "saarland_dsai_guide.pdf:p2",
+        "tu_darmstadt_aiml_guide.pdf:p2"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    }
+  ]
+}

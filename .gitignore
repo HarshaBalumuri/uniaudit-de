@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+qdrant_db/
+qdrant_uni_db/
+qdrant_uni_eval_db/
+qdrant_storage/
+*.npy
+*_cache.json
+.DS_Store
+Thumbs.db
+.vscode/

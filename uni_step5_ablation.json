@@ -1,0 +1,5160 @@
+{
+  "timestamp_utc": "2026-12-28T12:31:29.095925+00:00",
+  "embed_model": "BAAI/bge-m3",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "dataset": "eval_uni_dataset.json",
+  "total_questions": 30,
+  "stages": [
+    {
+      "stage_label": "1. Qdrant Dense",
+      "mode": "dense",
+      "top_k": 5,
+      "candidate_k": 25,
+      "rerank_k": null,
+      "avg_latency_ms": 2.6,
+      "total_time_s": 0.1,
+      "metrics": {
+        "hit_at_1": 0.5833,
+        "hit_at_3": 0.875,
+        "hit_at_5": 0.9167,
+        "mrr_at_5": 0.7306
+      },
+      "score_stats": {
+        "answerable_mean": 0.6632,
+        "answerable_min": 0.5765,
+        "answerable_max": 0.7504,
+        "unanswerable_mean": 0.6597,
+        "unanswerable_min": 0.5963,
+        "unanswerable_max": 0.7219,
+        "mean_gap": 0.0035,
+        "clean_split": false
+      },
+      "per_category": {
+        "cross_lingual_de_en": {
+          "count": 12,
+          "answerable": true,
+          "hit_at_1": 0.75,
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.875
+        },
+        "en_to_en": {
+          "count": 12,
+          "answerable": true,
+          "hit_at_1": 0.4167,
+          "hit_at_5": 0.8333,
+          "mrr_at_5": 0.5861
+        },
+        "unanswerable": {
+          "count": 6,
+          "answerable": false,
+          "mean_top1_score": 0.6597,
+          "max_top1_score": 0.7219
+        }
+      },
+      "details": [
+        {
+          "id": "uni_en_01",
+          "question": "Is a Medium of Instruction (MOI) certificate or university letter accepted as proof of English proficiency for Saarland University M.Sc. DSAI?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6536,
+          "first_relevant_rank": 3,
+          "reciprocal_rank": 0.3333,
+          "latency_ms": 11.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6536,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6263,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6199,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6127,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5977,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_02",
+          "question": "What are the minimum CGPA and class rank requirements for admission to Saarland University M.Sc. DSAI?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6801,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.7,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6801,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.667,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6004,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.547,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5259,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_03",
+          "question": "Can an industrial internship at Saarland University M.Sc. DSAI be approved retroactively, and how many ECTS credits does it carry?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.696,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.696,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.639,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6069,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5881,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5879,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_04",
+          "question": "Who is the Examinations Office contact person for M.Sc. DSAI at Saarland University and who chairs the DSAI Examination Board?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.7504,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.7504,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6182,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5465,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5303,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5075,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_05",
+          "question": "What are the accepted English C1 test scores for TU Darmstadt M.Sc. Artificial Intelligence and Machine Learning?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6969,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6969,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6783,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5954,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5901,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5844,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_06",
+          "question": "What is the maximum amount of conditional coursework (Auflagen) allowed for TU Darmstadt M.Sc. AI & ML, and how many exam attempts are permitted per condition?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6663,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6663,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6439,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6416,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6246,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.6095,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_07",
+          "question": "What happens if a TU Darmstadt M.Sc. AI & ML student earns fewer than 20 CP by the end of semester 2?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.624,
+          "first_relevant_rank": 5,
+          "reciprocal_rank": 0.2,
+          "latency_ms": 2.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.624,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.5967,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5818,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5778,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5632,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_08",
+          "question": "How many times can a student take an oral supplementary exam (mEP) in TU Darmstadt M.Sc. AI & ML, and does changing the PO grant a second one?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.7202,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.7202,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6041,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5779,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.571,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5683,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_09",
+          "question": "What are the mandatory GRE General Test thresholds and the maximum conditional coursework (Auflagen) cap for RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.7122,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.7122,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6813,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6228,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6046,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.6041,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_10",
+          "question": "What are the Non-EU and EU/DE application deadlines for Winter and Summer semesters in RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6767,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6767,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6462,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6258,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.625,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.6157,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_11",
+          "question": "How many credit points and which mandatory module are required before registering the Master's thesis in RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.691,
+          "first_relevant_rank": null,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.691,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6558,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6536,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6362,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.6233,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_en_12",
+          "question": "What grades are required to graduate 'With Distinction' at RWTH Aachen M.Sc. Data Science, and how is the overall GPA rounded?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.6611,
+          "first_relevant_rank": null,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6611,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6497,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6034,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5686,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5564,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_01",
+          "question": "Welche Bewerbungsfristen (regulär und Early-Action) gelten für das Winter- und Sommersemester im M.Sc. DSAI an der Universität des Saarlandes?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.7036,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 1.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.7036,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6314,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6232,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6078,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5777,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_02",
+          "question": "Wer benötigt für den M.Sc. DSAI an der Universität des Saarlandes einen GRE General Test oder GATE, und zählen GRE Subject Tests?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6435,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 1.9,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6435,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6285,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6088,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6057,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5987,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_03",
+          "question": "Bis wann muss ein ärztliches Attest bei krankheitsbedingtem Prüfungsrücktritt im M.Sc. DSAI an der Universität des Saarlandes vorliegen?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.6902,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6902,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.689,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5976,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5889,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5787,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_04",
+          "question": "Darf man im M.Sc. DSAI an der Universität des Saarlandes eigene frühere Publikationen in der Masterarbeit wiederverwenden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.5794,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.5794,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.5719,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5699,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5659,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5566,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_05",
+          "question": "Auf wie viele Masterstudiengänge der Informatik (AI & ML, Computer Science, IT Security) darf man sich pro Bewerbungszeitraum an der TU Darmstadt bewerben?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6585,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6585,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6402,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6342,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5914,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5836,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_06",
+          "question": "Wann finden die Bewerbungszeiträume (Ausschlussfristen) und die schriftliche Aufnahmeprüfung vor Ort für den M.Sc. AI & ML an der TU Darmstadt statt?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.6215,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6215,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6186,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5864,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5858,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5856,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_07",
+          "question": "Wie viele Leistungspunkte (CP) und wie viele Wochen Bearbeitungszeit umfasst die Masterarbeit im M.Sc. AI & ML an der TU Darmstadt?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.6725,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6725,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.633,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6131,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5997,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5888,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_08",
+          "question": "Wie werden ausländische Noten bei der Anerkennung im Fachbereich Informatik (FB 20) der TU Darmstadt umgerechnet, und wie oft darf die Masterarbeit wiederholt werden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.6872,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 1.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6872,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6168,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.609,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5926,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.589,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_09",
+          "question": "Welche Englisch-Sprachnachweise auf B2-Niveau werden für den M.Sc. Data Science an der RWTH Aachen akzeptiert?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6404,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6404,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6166,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6005,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5835,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5657,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_10",
+          "question": "Wie viele Wiederholungsversuche gibt es bei Prüfungen an der RWTH Aachen und wann ist eine mündliche Ergänzungsprüfung möglich?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.6098,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6098,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.5857,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5439,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.538,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5319,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_11",
+          "question": "Bis wann kann man sich an der RWTH Aachen regulär von Prüfungen abmelden und wie lange müssen Original-Atteste aufbewahrt werden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.5765,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.5765,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.5728,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.565,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5626,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5518,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_de_12",
+          "question": "Welche Sprachfassung der RWTH-Prüfungsordnungen ist rechtlich verbindlich und welche Ordnung hat im Konfliktfall Vorrang?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            1
+          ],
+          "top1_score": 0.6054,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6054,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.4811,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.4799,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.4748,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.4738,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_01",
+          "question": "What exact minimum GRE Quantitative score is required to be exempt from the TU Darmstadt M.Sc. AI & ML Entrance Exam?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.67,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 2.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.67,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6412,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5952,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5908,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.584,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_02",
+          "question": "By what exact deadline must Indian applicants submit their APS certificate for RWTH Aachen M.Sc. Data Science?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.7219,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.7219,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6444,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6265,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.6104,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.586,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_03",
+          "question": "Does TU Darmstadt M.Sc. AI & ML accept an English Medium of Instruction (MOI) letter instead of IELTS or TOEFL?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.6374,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 2.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6374,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6152,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5883,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5883,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5747,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_04",
+          "question": "Wie hoch sind die Studiengebühren pro Semester für Nicht-EU-Studierende im M.Sc. Data Science an der RWTH Aachen?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.5963,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 2.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.5963,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.5924,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5564,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5501,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5099,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_05",
+          "question": "Welche genaue Mindestpunktzahl im GATE-Test ist für die Befreiung von der Aufnahmeprüfung im M.Sc. AI & ML an der TU Darmstadt erforderlich?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.6771,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 2.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6771,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.6241,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.6062,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5812,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5749,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_06",
+          "question": "Welchen Notendurchschnitt (NC) verlangt die TU München (TUM) für den Masterstudiengang Informatik?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.6556,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 2.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6556,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.5909,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.5844,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 3,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.5807,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.5527,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage_label": "2. Qdrant + BM25 (RRF)",
+      "mode": "hybrid",
+      "top_k": 5,
+      "candidate_k": 25,
+      "rerank_k": null,
+      "avg_latency_ms": 3.4,
+      "total_time_s": 0.1,
+      "metrics": {
+        "hit_at_1": 0.5417,
+        "hit_at_3": 0.9167,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.725
+      },
+      "score_stats": {
+        "answerable_mean": 0.0325,
+        "answerable_min": 0.032,
+        "answerable_max": 0.0328,
+        "unanswerable_mean": 0.0325,
+        "unanswerable_min": 0.0318,
+        "unanswerable_max": 0.0328,
+        "mean_gap": 0.0,
+        "clean_split": false
+      },
+      "per_category": {
+        "cross_lingual_de_en": {
+          "count": 12,
+          "answerable": true,
+          "hit_at_1": 0.5,
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.6972
+        },
+        "en_to_en": {
+          "count": 12,
+          "answerable": true,
+          "hit_at_1": 0.5833,
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.7528
+        },
+        "unanswerable": {
+          "count": 6,
+          "answerable": false,
+          "mean_top1_score": 0.0325,
+          "max_top1_score": 0.0328
+        }
+      },
+      "details": [
+        {
+          "id": "uni_en_01",
+          "question": "Is a Medium of Instruction (MOI) certificate or university letter accepted as proof of English proficiency for Saarland University M.Sc. DSAI?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0325,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 4.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.0306,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 8,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0303,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_en_02",
+          "question": "What are the minimum CGPA and class rank requirements for admission to Saarland University M.Sc. DSAI?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0323,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0284,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 23,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_en_03",
+          "question": "Can an industrial internship at Saarland University M.Sc. DSAI be approved retroactively, and how many ECTS credits does it carry?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0308,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0308,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 5
+            }
+          ]
+        },
+        {
+          "id": "uni_en_04",
+          "question": "Who is the Examinations Office contact person for M.Sc. DSAI at Saarland University and who chairs the DSAI Examination Board?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0312,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0308,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 7
+            }
+          ]
+        },
+        {
+          "id": "uni_en_05",
+          "question": "What are the accepted English C1 test scores for TU Darmstadt M.Sc. Artificial Intelligence and Machine Learning?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0317,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.0312,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0304,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 10,
+              "bm25_rank": 2
+            }
+          ]
+        },
+        {
+          "id": "uni_en_06",
+          "question": "What is the maximum amount of conditional coursework (Auflagen) allowed for TU Darmstadt M.Sc. AI & ML, and how many exam attempts are permitted per condition?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0323,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.7,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0311,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 7
+            },
+            {
+              "rank": 5,
+              "score": 0.0305,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 6
+            }
+          ]
+        },
+        {
+          "id": "uni_en_07",
+          "question": "What happens if a TU Darmstadt M.Sc. AI & ML student earns fewer than 20 CP by the end of semester 2?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0323,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 3.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.0306,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 9
+            },
+            {
+              "rank": 4,
+              "score": 0.0305,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 6,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0303,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_en_08",
+          "question": "How many times can a student take an oral supplementary exam (mEP) in TU Darmstadt M.Sc. AI & ML, and does changing the PO grant a second one?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 4.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0315,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.031,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.031,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0308,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_en_09",
+          "question": "What are the mandatory GRE General Test thresholds and the maximum conditional coursework (Auflagen) cap for RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.7,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0306,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_en_10",
+          "question": "What are the Non-EU and EU/DE application deadlines for Winter and Summer semesters in RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.032,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.7,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.0315,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.031,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 3
+            }
+          ]
+        },
+        {
+          "id": "uni_en_11",
+          "question": "How many credit points and which mandatory module are required before registering the Master's thesis in RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0323,
+          "first_relevant_rank": 5,
+          "reciprocal_rank": 0.2,
+          "latency_ms": 3.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.0308,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0306,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 7,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_en_12",
+          "question": "What grades are required to graduate 'With Distinction' at RWTH Aachen M.Sc. Data Science, and how is the overall GPA rounded?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0325,
+          "first_relevant_rank": 3,
+          "reciprocal_rank": 0.3333,
+          "latency_ms": 3.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 7,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 4,
+              "score": 0.031,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 5,
+              "score": 0.031,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_de_01",
+          "question": "Welche Bewerbungsfristen (regulär und Early-Action) gelten für das Winter- und Sommersemester im M.Sc. DSAI an der Universität des Saarlandes?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0325,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.0315,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.0313,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0311,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 8,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_de_02",
+          "question": "Wer benötigt für den M.Sc. DSAI an der Universität des Saarlandes einen GRE General Test oder GATE, und zählen GRE Subject Tests?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0306,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 8,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0305,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.03,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 11
+            }
+          ]
+        },
+        {
+          "id": "uni_de_03",
+          "question": "Bis wann muss ein ärztliches Attest bei krankheitsbedingtem Prüfungsrücktritt im M.Sc. DSAI an der Universität des Saarlandes vorliegen?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0323,
+          "first_relevant_rank": 3,
+          "reciprocal_rank": 0.3333,
+          "latency_ms": 3.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.032,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.0305,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 6,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0303,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_de_04",
+          "question": "Darf man im M.Sc. DSAI an der Universität des Saarlandes eigene frühere Publikationen in der Masterarbeit wiederverwenden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 3.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0301,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 9,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.0297,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 10,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0294,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 8,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_de_05",
+          "question": "Auf wie viele Masterstudiengänge der Informatik (AI & ML, Computer Science, IT Security) darf man sich pro Bewerbungszeitraum an der TU Darmstadt bewerben?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0315,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0303,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 8,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0301,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": 9
+            }
+          ]
+        },
+        {
+          "id": "uni_de_06",
+          "question": "Wann finden die Bewerbungszeiträume (Ausschlussfristen) und die schriftliche Aufnahmeprüfung vor Ort für den M.Sc. AI & ML an der TU Darmstadt statt?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.032,
+          "first_relevant_rank": 5,
+          "reciprocal_rank": 0.2,
+          "latency_ms": 3.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.032,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0303,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 8
+            },
+            {
+              "rank": 5,
+              "score": 0.0302,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 2,
+              "bm25_rank": 11
+            }
+          ]
+        },
+        {
+          "id": "uni_de_07",
+          "question": "Wie viele Leistungspunkte (CP) und wie viele Wochen Bearbeitungszeit umfasst die Masterarbeit im M.Sc. AI & ML an der TU Darmstadt?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0325,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 3.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0309,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 9
+            },
+            {
+              "rank": 3,
+              "score": 0.0303,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.0297,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 11,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0296,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 14,
+              "bm25_rank": 2
+            }
+          ]
+        },
+        {
+          "id": "uni_de_08",
+          "question": "Wie werden ausländische Noten bei der Anerkennung im Fachbereich Informatik (FB 20) der TU Darmstadt umgerechnet, und wie oft darf die Masterarbeit wiederholt werden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.032,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0306,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 7,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0305,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 6
+            }
+          ]
+        },
+        {
+          "id": "uni_de_09",
+          "question": "Welche Englisch-Sprachnachweise auf B2-Niveau werden für den M.Sc. Data Science an der RWTH Aachen akzeptiert?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.0325,
+          "first_relevant_rank": 3,
+          "reciprocal_rank": 0.3333,
+          "latency_ms": 3.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0318,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.0313,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0303,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 8,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_de_10",
+          "question": "Wie viele Wiederholungsversuche gibt es bei Prüfungen an der RWTH Aachen und wann ist eine mündliche Ergänzungsprüfung möglich?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0323,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 6,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 4,
+              "score": 0.0295,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 12,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0287,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 15,
+              "bm25_rank": 5
+            }
+          ]
+        },
+        {
+          "id": "uni_de_11",
+          "question": "Bis wann kann man sich an der RWTH Aachen regulär von Prüfungen abmelden und wie lange müssen Original-Atteste aufbewahrt werden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0328,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 3.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0312,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0303,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 6,
+              "bm25_rank": 6
+            }
+          ]
+        },
+        {
+          "id": "uni_de_12",
+          "question": "Welche Sprachfassung der RWTH-Prüfungsordnungen ist rechtlich verbindlich und welche Ordnung hat im Konfliktfall Vorrang?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            1
+          ],
+          "top1_score": 0.0325,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.0315,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.0309,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 9,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 4,
+              "score": 0.0305,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0299,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 10,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_01",
+          "question": "What exact minimum GRE Quantitative score is required to be exempt from the TU Darmstadt M.Sc. AI & ML Entrance Exam?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0318,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 3.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0318,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0307,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 10,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_02",
+          "question": "By what exact deadline must Indian applicants submit their APS certificate for RWTH Aachen M.Sc. Data Science?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0323,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 3.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.0318,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.0311,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.0299,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_03",
+          "question": "Does TU Darmstadt M.Sc. AI & ML accept an English Medium of Instruction (MOI) letter instead of IELTS or TOEFL?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0325,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 3.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 3,
+              "score": 0.031,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.0307,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 10,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 5,
+              "score": 0.0304,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 9
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_04",
+          "question": "Wie hoch sind die Studiengebühren pro Semester für Nicht-EU-Studierende im M.Sc. Data Science an der RWTH Aachen?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0328,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 3.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0315,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0299,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 9,
+              "bm25_rank": 5
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_05",
+          "question": "Welche genaue Mindestpunktzahl im GATE-Test ist für die Befreiung von der Aufnahmeprüfung im M.Sc. AI & ML an der TU Darmstadt erforderlich?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0328,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 3.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0313,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.03,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 12,
+              "bm25_rank": 2
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_06",
+          "question": "Welchen Notendurchschnitt (NC) verlangt die TU München (TUM) für den Masterstudiengang Informatik?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0328,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 3.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0281,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 20,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0279,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 17,
+              "bm25_rank": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage_label": "3. Hybrid + bge-reranker",
+      "mode": "hybrid_rerank",
+      "top_k": 5,
+      "candidate_k": 25,
+      "rerank_k": 25,
+      "avg_latency_ms": 822.9,
+      "total_time_s": 24.7,
+      "metrics": {
+        "hit_at_1": 0.875,
+        "hit_at_3": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.9375
+      },
+      "score_stats": {
+        "answerable_mean": 0.7488,
+        "answerable_min": 0.0711,
+        "answerable_max": 0.9998,
+        "unanswerable_mean": 0.5532,
+        "unanswerable_min": 0.0437,
+        "unanswerable_max": 0.8984,
+        "mean_gap": 0.1955,
+        "clean_split": false
+      },
+      "per_category": {
+        "cross_lingual_de_en": {
+          "count": 12,
+          "answerable": true,
+          "hit_at_1": 0.9167,
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.9583
+        },
+        "en_to_en": {
+          "count": 12,
+          "answerable": true,
+          "hit_at_1": 0.8333,
+          "hit_at_5": 1.0,
+          "mrr_at_5": 0.9167
+        },
+        "unanswerable": {
+          "count": 6,
+          "answerable": false,
+          "mean_top1_score": 0.5532,
+          "max_top1_score": 0.8984
+        }
+      },
+      "details": [
+        {
+          "id": "uni_en_01",
+          "question": "Is a Medium of Instruction (MOI) certificate or university letter accepted as proof of English proficiency for Saarland University M.Sc. DSAI?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.9831,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 961.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9831,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.263,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.2179,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.1123,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 8,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0735,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 7
+            }
+          ]
+        },
+        {
+          "id": "uni_en_02",
+          "question": "What are the minimum CGPA and class rank requirements for admission to Saarland University M.Sc. DSAI?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.9409,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 841.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9409,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.851,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.5272,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.3559,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.3275,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 23,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_en_03",
+          "question": "Can an industrial internship at Saarland University M.Sc. DSAI be approved retroactively, and how many ECTS credits does it carry?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.9679,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 836.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9679,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0353,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0238,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.0202,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 9
+            },
+            {
+              "rank": 5,
+              "score": 0.013,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 8,
+              "bm25_rank": 3
+            }
+          ]
+        },
+        {
+          "id": "uni_en_04",
+          "question": "Who is the Examinations Office contact person for M.Sc. DSAI at Saarland University and who chairs the DSAI Examination Board?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.9998,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 877.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9998,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.2429,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.1088,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.0859,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0496,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 7,
+              "bm25_rank": 6
+            }
+          ]
+        },
+        {
+          "id": "uni_en_05",
+          "question": "What are the accepted English C1 test scores for TU Darmstadt M.Sc. Artificial Intelligence and Machine Learning?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.6379,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 929.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.6379,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": null,
+              "bm25_rank": 7
+            },
+            {
+              "rank": 2,
+              "score": 0.5377,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 3,
+              "score": 0.3335,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 11
+            },
+            {
+              "rank": 4,
+              "score": 0.3084,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 10,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.1603,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": 5
+            }
+          ]
+        },
+        {
+          "id": "uni_en_06",
+          "question": "What is the maximum amount of conditional coursework (Auflagen) allowed for TU Darmstadt M.Sc. AI & ML, and how many exam attempts are permitted per condition?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.9262,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 959.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9262,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.9037,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 6,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.1726,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.126,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 8,
+              "bm25_rank": 15
+            },
+            {
+              "rank": 5,
+              "score": 0.1047,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 18,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_en_07",
+          "question": "What happens if a TU Darmstadt M.Sc. AI & ML student earns fewer than 20 CP by the end of semester 2?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.8953,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 823.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8953,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.0838,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.032,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": 8
+            },
+            {
+              "rank": 4,
+              "score": 0.0271,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 3,
+              "bm25_rank": 13
+            },
+            {
+              "rank": 5,
+              "score": 0.0235,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 12,
+              "bm25_rank": 15
+            }
+          ]
+        },
+        {
+          "id": "uni_en_08",
+          "question": "How many times can a student take an oral supplementary exam (mEP) in TU Darmstadt M.Sc. AI & ML, and does changing the PO grant a second one?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.937,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 835.9,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.937,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.1628,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 10,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0932,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 7,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.0402,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 9,
+              "bm25_rank": 11
+            },
+            {
+              "rank": 5,
+              "score": 0.0343,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 8
+            }
+          ]
+        },
+        {
+          "id": "uni_en_09",
+          "question": "What are the mandatory GRE General Test thresholds and the maximum conditional coursework (Auflagen) cap for RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.9319,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 848.7,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9319,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.5458,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.4202,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 8
+            },
+            {
+              "rank": 4,
+              "score": 0.2944,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 7,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 5,
+              "score": 0.2291,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            }
+          ]
+        },
+        {
+          "id": "uni_en_10",
+          "question": "What are the Non-EU and EU/DE application deadlines for Winter and Summer semesters in RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.8826,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 817.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8826,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.8199,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.7234,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.553,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 8,
+              "bm25_rank": 9
+            },
+            {
+              "rank": 5,
+              "score": 0.4348,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 7
+            }
+          ]
+        },
+        {
+          "id": "uni_en_11",
+          "question": "How many credit points and which mandatory module are required before registering the Master's thesis in RWTH Aachen M.Sc. Data Science?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.9077,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 826.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9077,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.5666,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 7,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.2712,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.1399,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.1153,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 7
+            }
+          ]
+        },
+        {
+          "id": "uni_en_12",
+          "question": "What grades are required to graduate 'With Distinction' at RWTH Aachen M.Sc. Data Science, and how is the overall GPA rounded?",
+          "category": "en_to_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.8276,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 840.9,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8276,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 7,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.559,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.2517,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 4,
+              "score": 0.1184,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0967,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            }
+          ]
+        },
+        {
+          "id": "uni_de_01",
+          "question": "Welche Bewerbungsfristen (regulär und Early-Action) gelten für das Winter- und Sommersemester im M.Sc. DSAI an der Universität des Saarlandes?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.9615,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 798.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.9615,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.3993,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 8,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.3965,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.357,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.3333,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 5
+            }
+          ]
+        },
+        {
+          "id": "uni_de_02",
+          "question": "Wer benötigt für den M.Sc. DSAI an der Universität des Saarlandes einen GRE General Test oder GATE, und zählen GRE Subject Tests?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.759,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 787.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.759,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.2519,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 11
+            },
+            {
+              "rank": 3,
+              "score": 0.1615,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.1269,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 4,
+              "bm25_rank": 10
+            },
+            {
+              "rank": 5,
+              "score": 0.0802,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 13,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_de_03",
+          "question": "Bis wann muss ein ärztliches Attest bei krankheitsbedingtem Prüfungsrücktritt im M.Sc. DSAI an der Universität des Saarlandes vorliegen?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.4813,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 763.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.4813,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 2,
+              "score": 0.2286,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0719,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 4,
+              "score": 0.0371,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 6,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 5,
+              "score": 0.0207,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 13,
+              "bm25_rank": 14
+            }
+          ]
+        },
+        {
+          "id": "uni_de_04",
+          "question": "Darf man im M.Sc. DSAI an der Universität des Saarlandes eigene frühere Publikationen in der Masterarbeit wiederverwenden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "saarland_dsai_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.1491,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 762.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.1491,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 2,
+              "score": 0.0558,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 14
+            },
+            {
+              "rank": 3,
+              "score": 0.0447,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 4,
+              "score": 0.0445,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.0126,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": null,
+              "bm25_rank": 15
+            }
+          ]
+        },
+        {
+          "id": "uni_de_05",
+          "question": "Auf wie viele Masterstudiengänge der Informatik (AI & ML, Computer Science, IT Security) darf man sich pro Bewerbungszeitraum an der TU Darmstadt bewerben?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.7058,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 821.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.7058,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 2,
+              "score": 0.2497,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.1122,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 8,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.051,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 3,
+              "bm25_rank": 15
+            },
+            {
+              "rank": 5,
+              "score": 0.0503,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            }
+          ]
+        },
+        {
+          "id": "uni_de_06",
+          "question": "Wann finden die Bewerbungszeiträume (Ausschlussfristen) und die schriftliche Aufnahmeprüfung vor Ort für den M.Sc. AI & ML an der TU Darmstadt statt?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.5443,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 826.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.5443,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 2,
+              "bm25_rank": 11
+            },
+            {
+              "rank": 2,
+              "score": 0.2827,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.2791,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.1686,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 5,
+              "score": 0.0521,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 8,
+              "bm25_rank": 5
+            }
+          ]
+        },
+        {
+          "id": "uni_de_07",
+          "question": "Wie viele Leistungspunkte (CP) und wie viele Wochen Bearbeitungszeit umfasst die Masterarbeit im M.Sc. AI & ML an der TU Darmstadt?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.957,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 762.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.957,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 9
+            },
+            {
+              "rank": 2,
+              "score": 0.8389,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.1865,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 3,
+              "dense_rank": 5,
+              "bm25_rank": 11
+            },
+            {
+              "rank": 4,
+              "score": 0.1754,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 14,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.148,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 3,
+              "bm25_rank": 20
+            }
+          ]
+        },
+        {
+          "id": "uni_de_08",
+          "question": "Wie werden ausländische Noten bei der Anerkennung im Fachbereich Informatik (FB 20) der TU Darmstadt umgerechnet, und wie oft darf die Masterarbeit wiederholt werden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "tu_darmstadt_aiml_guide.pdf",
+          "expected_pages": [
+            4
+          ],
+          "top1_score": 0.8391,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 779.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8391,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.3999,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 3,
+              "score": 0.0168,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0077,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 7,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0076,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 6
+            }
+          ]
+        },
+        {
+          "id": "uni_de_09",
+          "question": "Welche Englisch-Sprachnachweise auf B2-Niveau werden für den M.Sc. Data Science an der RWTH Aachen akzeptiert?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            2
+          ],
+          "top1_score": 0.2705,
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 834.1,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.2705,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.2449,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.1807,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 4,
+              "score": 0.1323,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 5,
+              "score": 0.0294,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 8,
+              "bm25_rank": 4
+            }
+          ]
+        },
+        {
+          "id": "uni_de_10",
+          "question": "Wie viele Wiederholungsversuche gibt es bei Prüfungen an der RWTH Aachen und wann ist eine mündliche Ergänzungsprüfung möglich?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.5546,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 786.0,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.5546,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 1,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.0614,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": null
+            },
+            {
+              "rank": 3,
+              "score": 0.0511,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": null
+            },
+            {
+              "rank": 4,
+              "score": 0.0155,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.0123,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 6,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_de_11",
+          "question": "Bis wann kann man sich an der RWTH Aachen regulär von Prüfungen abmelden und wie lange müssen Original-Atteste aufbewahrt werden?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            3
+          ],
+          "top1_score": 0.0711,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 774.4,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0711,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 2,
+              "score": 0.0295,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 6,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 3,
+              "score": 0.0141,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 3,
+              "dense_rank": 4,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.011,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 5,
+              "score": 0.0052,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_de_12",
+          "question": "Welche Sprachfassung der RWTH-Prüfungsordnungen ist rechtlich verbindlich und welche Ordnung hat im Konfliktfall Vorrang?",
+          "category": "cross_lingual_de_en",
+          "answerable": true,
+          "expected_source": "rwth_data_science_guide.pdf",
+          "expected_pages": [
+            1
+          ],
+          "top1_score": 0.839,
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 779.5,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.839,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.0033,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 3,
+              "score": 0.0031,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0031,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 3,
+              "dense_rank": 10,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.002,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 4,
+              "dense_rank": 7,
+              "bm25_rank": null
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_01",
+          "question": "What exact minimum GRE Quantitative score is required to be exempt from the TU Darmstadt M.Sc. AI & ML Entrance Exam?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.8984,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 810.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8984,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.813,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 10,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.4991,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.2712,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 5,
+              "score": 0.133,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 7
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_02",
+          "question": "By what exact deadline must Indian applicants submit their APS certificate for RWTH Aachen M.Sc. Data Science?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.8636,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 797.2,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8636,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 2,
+              "score": 0.6986,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 3,
+              "score": 0.3134,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 6,
+              "bm25_rank": 8
+            },
+            {
+              "rank": 4,
+              "score": 0.2679,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 22
+            },
+            {
+              "rank": 5,
+              "score": 0.0889,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 3,
+              "bm25_rank": 1
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_03",
+          "question": "Does TU Darmstadt M.Sc. AI & ML accept an English Medium of Instruction (MOI) letter instead of IELTS or TOEFL?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.4832,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 805.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.4832,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 10,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.2093,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 1,
+              "dense_rank": 2,
+              "bm25_rank": 6
+            },
+            {
+              "rank": 3,
+              "score": 0.1974,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 11,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.0508,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 5,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.0342,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 9,
+              "bm25_rank": 3
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_04",
+          "question": "Wie hoch sind die Studiengebühren pro Semester für Nicht-EU-Studierende im M.Sc. Data Science an der RWTH Aachen?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.1568,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 794.3,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.1568,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 5,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.1543,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.0791,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 4,
+              "score": 0.0482,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 1,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 5,
+              "score": 0.0143,
+              "source": "rwth_data_science_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 12
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_05",
+          "question": "Welche genaue Mindestpunktzahl im GATE-Test ist für die Befreiung von der Aufnahmeprüfung im M.Sc. AI & ML an der TU Darmstadt erforderlich?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.8735,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 817.8,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.8735,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 2,
+              "score": 0.7214,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 4,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 3,
+              "score": 0.7083,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 3,
+              "bm25_rank": 5
+            },
+            {
+              "rank": 4,
+              "score": 0.1552,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 2,
+              "bm25_rank": 4
+            },
+            {
+              "rank": 5,
+              "score": 0.1035,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 12,
+              "bm25_rank": 2
+            }
+          ]
+        },
+        {
+          "id": "uni_trap_06",
+          "question": "Welchen Notendurchschnitt (NC) verlangt die TU München (TUM) für den Masterstudiengang Informatik?",
+          "category": "unanswerable",
+          "answerable": false,
+          "expected_source": null,
+          "expected_pages": null,
+          "top1_score": 0.0437,
+          "first_relevant_rank": null,
+          "reciprocal_rank": null,
+          "latency_ms": 788.6,
+          "top_results": [
+            {
+              "rank": 1,
+              "score": 0.0437,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 4,
+              "dense_rank": 2,
+              "bm25_rank": 2
+            },
+            {
+              "rank": 2,
+              "score": 0.0431,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 1,
+              "bm25_rank": 1
+            },
+            {
+              "rank": 3,
+              "score": 0.0358,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 4,
+              "bm25_rank": 3
+            },
+            {
+              "rank": 4,
+              "score": 0.0256,
+              "source": "saarland_dsai_guide.pdf",
+              "page": 2,
+              "dense_rank": 11,
+              "bm25_rank": null
+            },
+            {
+              "rank": 5,
+              "score": 0.0157,
+              "source": "tu_darmstadt_aiml_guide.pdf",
+              "page": 2,
+              "dense_rank": 7,
+              "bm25_rank": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

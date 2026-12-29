@@ -1,0 +1,525 @@
+{
+  "timestamp_utc": "2026-12-27T15:49:53.645765+00:00",
+  "partial": false,
+  "mode": "hybrid_rerank",
+  "generator_model": "gemini-3.5-flash-lite",
+  "judge_model": "gemini-3.5-flash-lite",
+  "embed_model": "BAAI/bge-m3",
+  "total_evaluated": 16,
+  "deterministic_metrics": {
+    "refusal_accuracy": 1.0,
+    "unans_refused_count": 4,
+    "unans_total": 4,
+    "answer_rate": 1.0,
+    "ans_answered_count": 12,
+    "ans_total": 12,
+    "language_match_accuracy": 1.0,
+    "lang_ok_count": 16,
+    "lang_total": 16,
+    "citation_presence_rate": 1.0,
+    "citation_validity_rate": 0.9655,
+    "citation_all_valid_answers": 10,
+    "valid_citation_tags": 28,
+    "total_citation_tags": 29
+  },
+  "ragas_metrics": {
+    "overall": {
+      "faithfulness": 0.9167,
+      "faithfulness_n": 12,
+      "answer_relevancy": 0.9215,
+      "answer_relevancy_n": 12,
+      "context_precision": 0.8059,
+      "context_precision_n": 12
+    },
+    "per_category": {
+      "cross_lingual_de_en": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9418,
+        "context_precision": 0.8333
+      },
+      "cross_lingual_en_de": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9087,
+        "context_precision": 0.6681
+      },
+      "de_to_de": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9328,
+        "context_precision": 1.0
+      },
+      "en_to_en": {
+        "faithfulness": 0.6667,
+        "answer_relevancy": 0.9026,
+        "context_precision": 0.7222
+      }
+    }
+  },
+  "details": [
+    {
+      "id": "de_01",
+      "question": "Welche Version und welches Stand-Datum hat die BSI TR-02102-1 Richtlinie?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "answer": "Die Version der BSI TR-02102-1 Richtlinie ist 2026-01 und das Stand-Datum ist der 23. Januar 2026 [bsi_tr02102_1_de.pdf, p. 1].",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p1",
+        "bsi_tr02102_1_de.pdf:p2",
+        "bsi_tr02102_1_de.pdf:p19",
+        "bsi_tr02102_1_de.pdf:p94",
+        "bsi_tr02102_1_de.pdf:p92"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "de_02",
+      "question": "Ab welcher Version empfiehlt das BSI Argon2id für passwortbasierte Schlüsselableitung?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "answer": "Das BSI empfiehlt Argon2id für die passwortbasierte Schlüsselableitung ab der Version 2020-01 (Datum: 24.03.2020) [bsi_tr02102_1_de.pdf, p. 2].",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p2",
+        "bsi_tr02102_1_de.pdf:p81",
+        "bsi_tr02102_1_de.pdf:p81",
+        "bsi_tr02102_1_de.pdf:p81",
+        "bsi_tr02102_1_de.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8324,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "de_03",
+      "question": "Welche beispielhafte RSA-Schlüssellänge nennt Tabelle 1.1 für ein Sicherheitsniveau von mindestens 120 Bits?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "answer": "Tabelle 1.1 nennt für ein Sicherheitsniveau von mindestens 120 Bits eine beispielhafte RSA-Schlüssellänge von 2800 [bsi_tr02102_1_de.pdf, p. 20].",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p20",
+        "bsi_tr02102_1_de.pdf:p5",
+        "bsi_tr02102_1_de.pdf:p19",
+        "bsi_tr02102_1_de.pdf:p87",
+        "bsi_tr02102_1_de.pdf:p50"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9659,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "en_01",
+      "question": "In what situations should you restore the FRITZ!Box 7690 to factory settings?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "Based on the provided documents, you should restore the FRITZ!Box to factory settings in the following application examples:\n\n* You forgot the login information for the FRITZ!Box user interface and can no longer access the user interface [fritzbox-7690_man_en.pdf, p. 190].\n* The FRITZ!Box no longer works properly (for instance, due to improper settings) [fritzbox-7690_man_en.pdf, p. 190].\n* The FRITZ!Box is to be passed on to an outside party for repair [fritzbox-7690_man_en.pdf, p. 190].\n* The FRITZ!Box is to be resold to another user [fritzbox-7690_man_en.pdf, p. 190].\n* The FRITZ!Box is to be disposed of [fritzbox-7690_man_en.pdf, p. 190].\n* You lose your FRITZ!Box password and did not configure the Forgot Password push service [fritzbox-7690_man_en.pdf, p. 180, 243].",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p190",
+        "fritzbox-7690_man_en.pdf:p243",
+        "fritzbox-7690_man_en.pdf:p180",
+        "fritzbox-7690_man_en.pdf:p191",
+        "fritzbox-7690_man_en.pdf:p204"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 5,
+        "valid_citations": 5,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 1,
+        "has_citation": true,
+        "all_valid": false
+      },
+      "ragas": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8416,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "en_02",
+      "question": "How do I reset the FRITZ!Box 7690 to factory settings?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "To restore the FRITZ!Box to its factory settings, you can use the user interface or a phone [fritzbox-7690_man_en.pdf, p. 191] [fritzbox-7690_man_en.pdf, p. 243].\n\n**Via the User Interface:**\n1. Open the user interface (see page 54) [fritzbox-7690_man_en.pdf, p. 191].\n2. Click on **System > Backup** in the menu and then select the **Factory Settings** tab [fritzbox-7690_man_en.pdf, p. 191].\n3. Click on **Load Factory Settings** [fritzbox-7690_man_en.pdf, p. 191].\n\n**Via Phone:**\nYou can also restore factory settings by phone (which is necessary, for example, if you can no longer access the user interface because you forgot your password and did not configure the Forgot Password push service) [fritzbox-7690_man_en.pdf, p. 243].",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p191",
+        "fritzbox-7690_man_en.pdf:p187",
+        "fritzbox-7690_man_en.pdf:p243",
+        "fritzbox-7690_man_en.pdf:p190",
+        "fritzbox-7690_man_en.pdf:p177"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 6,
+        "valid_citations": 6,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8786,
+        "context_precision": 0.8333
+      }
+    },
+    {
+      "id": "en_03",
+      "question": "What is the maximum active power consumption and operating temperature range of the FRITZ!Box 7690?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "answer": "Based on the provided document, the maximum active power (energy consumption) and operating temperature range of the FRITZ!Box 7690 are as follows:\n\n* **Maximum active power (energy consumption):** 30 W [fritzbox-7690_man_en.pdf, p. 257]\n* **Operating temperature range:** 0°C – +40°C [fritzbox-7690_man_en.pdf, p. 257]",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p17",
+        "fritzbox-7690_man_en.pdf:p259",
+        "fritzbox-7690_man_en.pdf:p257",
+        "fritzbox-7690_man_en.pdf:p19",
+        "fritzbox-7690_man_en.pdf:p271"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9877,
+        "context_precision": 0.3333
+      }
+    },
+    {
+      "id": "xl_en_de_01",
+      "question": "When did BSI raise the security level to 120 bits in TR-02102-1?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "answer": "The BSI raised the security level to 120 bits on 09.01.2023 [bsi_tr02102_1_de.pdf, p. 2].",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p2",
+        "bsi_tr02102_1_de.pdf:p1",
+        "bsi_tr02102_1_de.pdf:p2",
+        "bsi_tr02102_1_de.pdf:p19",
+        "bsi_tr02102_1_de.pdf:p33"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8772,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "xl_en_de_02",
+      "question": "Are PTG.2 random number generators still recommended for general use by BSI?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "answer": "No, PTG.2 random number generators are no longer recommended for general use. Specifically, PTG.2 generators are no longer recommended for general purposes [bsi_tr02102_1_de.pdf, p. 2], and the direct use of PTG.2 generators is generally discouraged [bsi_tr02102_1_de.pdf, p. 69] and no longer recommended [bsi_tr02102_1_de.pdf, p. 85].",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p2",
+        "bsi_tr02102_1_de.pdf:p68",
+        "bsi_tr02102_1_de.pdf:p69",
+        "bsi_tr02102_1_de.pdf:p70",
+        "bsi_tr02102_1_de.pdf:p84"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 3,
+        "valid_citations": 2,
+        "invalid_citations": [
+          "bsi_tr02102_1_de.pdf:p85"
+        ],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": false
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9351,
+        "context_precision": 0.8042
+      }
+    },
+    {
+      "id": "xl_en_de_03",
+      "question": "What hash functions does BSI recommend?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "answer": "Based on the provided documents, the BSI recommends the following cryptographic hash functions:\n\n* SHA-256, SHA-512/256, SHA-384, and SHA-512 [bsi_tr02102_1_de.pdf, p. 51]\n* SHA3-256, SHA3-384, and SHA3-512 [bsi_tr02102_1_de.pdf, p. 51]",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p50",
+        "bsi_tr02102_1_de.pdf:p57",
+        "bsi_tr02102_1_de.pdf:p18",
+        "bsi_tr02102_1_de.pdf:p50",
+        "bsi_tr02102_1_de.pdf:p51"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 2,
+        "valid_citations": 2,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9138,
+        "context_precision": 0.2
+      }
+    },
+    {
+      "id": "xl_de_en_01",
+      "question": "Mit welchem Tastencode lässt sich die FRITZ!Box 7690 per Telefon auf Werkseinstellungen zurücksetzen?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Der Tastencode zum Zurücksetzen der FRITZ!Box auf die Werkseinstellungen lautet:\n\n`#991*15901590*` [fritzbox-7690_man_en.pdf, p. 244]",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p244",
+        "fritzbox-7690_man_en.pdf:p216",
+        "fritzbox-7690_man_en.pdf:p19",
+        "fritzbox-7690_man_en.pdf:p215",
+        "fritzbox-7690_man_en.pdf:p17"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8332,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "xl_de_en_02",
+      "question": "Welche Abmessungen und welche Versorgungsspannung hat die FRITZ!Box 7690?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Der FRITZ!Box 7690 wird eine Versorgungsspannung (Power adapter specification) von „12V 2,5A“ zugewiesen [fritzbox-7690_man_en.pdf, p. 19]. \n\nDie Abmessungen der FRITZ!Box 7690 werden in den bereitgestellten Dokumenten nicht genannt.",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p17",
+        "fritzbox-7690_man_en.pdf:p19",
+        "fritzbox-7690_man_en.pdf:p1",
+        "fritzbox-7690_man_en.pdf:p13",
+        "fritzbox-7690_man_en.pdf:p9"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 1,
+        "valid_citations": 1,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9923,
+        "context_precision": 0.5
+      }
+    },
+    {
+      "id": "xl_de_en_03",
+      "question": "Welche DSL-Anschlussarten und maximalen Geschwindigkeiten unterstützt die FRITZ!Box 7690?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "answer": "Die FRITZ!Box 7690 unterstützt die folgenden DSL-Anschlussarten und maximalen Geschwindigkeiten [fritzbox-7690_man_en.pdf, p. 17]:\n\n* ADSL2+ line (bis zu 24 Mbit/s) [fritzbox-7690_man_en.pdf, p. 17]\n* VDSL2 line [fritzbox-7690_man_en.pdf, p. 17]\n* VDSL2 line mit Vectoring (bis zu 100 Mbit/s) [fritzbox-7690_man_en.pdf, p. 17]\n* VDSL2 line mit Supervectoring (bis zu 300 Mbit/s) [fritzbox-7690_man_en.pdf, p. 17]",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p17",
+        "fritzbox-7690_man_en.pdf:p19",
+        "fritzbox-7690_man_en.pdf:p33",
+        "fritzbox-7690_man_en.pdf:p1",
+        "fritzbox-7690_man_en.pdf:p167"
+      ],
+      "deterministic": {
+        "refused": false,
+        "language_match": true,
+        "total_citations": 5,
+        "valid_citations": 5,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": true,
+        "all_valid": true
+      },
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "context_precision": 1.0
+      }
+    },
+    {
+      "id": "unans_en_06",
+      "question": "Which TLS 1.3 cipher suites does BSI recommend for web servers?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "I could not find the answer to this question in the provided documents.",
+      "retrieved_pages": [
+        "bsi_tr02102_1_de.pdf:p90",
+        "bsi_tr02102_1_de.pdf:p92",
+        "bsi_tr02102_1_de.pdf:p6",
+        "bsi_tr02102_1_de.pdf:p92",
+        "bsi_tr02102_1_de.pdf:p4"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    },
+    {
+      "id": "unans_de_06",
+      "question": "Unterstützt die FRITZ!Box 7690 Power over Ethernet (PoE+) und hat sie einen integrierten 5G-SIM-Kartensteckplatz?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "Ich konnte die Antwort auf diese Frage in den bereitgestellten Dokumenten nicht finden.",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p17",
+        "fritzbox-7690_man_en.pdf:p19",
+        "fritzbox-7690_man_en.pdf:p13",
+        "fritzbox-7690_man_en.pdf:p9",
+        "fritzbox-7690_man_en.pdf:p167"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    },
+    {
+      "id": "unans_en_01",
+      "question": "What is the battery life of the iPhone 16?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "I could not find the answer to this question in the provided documents.",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p267",
+        "fritzbox-7690_man_en.pdf:p272",
+        "fritzbox-7690_man_en.pdf:p272",
+        "fritzbox-7690_man_en.pdf:p269",
+        "fritzbox-7690_man_en.pdf:p272"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    },
+    {
+      "id": "unans_de_01",
+      "question": "Wie hoch ist die Akkulaufzeit des iPhone 16?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "answer": "Ich konnte die Antwort auf diese Frage in den bereitgestellten Dokumenten nicht finden.",
+      "retrieved_pages": [
+        "fritzbox-7690_man_en.pdf:p267",
+        "fritzbox-7690_man_en.pdf:p272",
+        "fritzbox-7690_man_en.pdf:p273",
+        "fritzbox-7690_man_en.pdf:p272",
+        "fritzbox-7690_man_en.pdf:p272"
+      ],
+      "deterministic": {
+        "refused": true,
+        "language_match": true,
+        "total_citations": 0,
+        "valid_citations": 0,
+        "invalid_citations": [],
+        "multi_page_bracket_warnings": 0,
+        "has_citation": false,
+        "all_valid": false
+      },
+      "ragas": null
+    }
+  ]
+}

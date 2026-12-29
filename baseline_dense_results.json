@@ -1,0 +1,2713 @@
+{
+  "top_k": 5,
+  "total_questions": 52,
+  "metrics": {
+    "hit_at_1": 0.6,
+    "hit_at_3": 0.825,
+    "hit_at_5": 0.925,
+    "mrr_at_5": 0.7225
+  },
+  "score_stats": {
+    "answerable_count": 40,
+    "answerable_mean_top1": 0.6781,
+    "answerable_min_top1": 0.6144,
+    "answerable_max_top1": 0.7694,
+    "unanswerable_count": 12,
+    "unanswerable_mean_top1": 0.4656,
+    "unanswerable_min_top1": 0.3158,
+    "unanswerable_max_top1": 0.6353,
+    "mean_score_gap": 0.2125
+  },
+  "per_category": {
+    "cross_lingual_de_en": {
+      "count": 10,
+      "answerable": true,
+      "hit_at_1": 0.4,
+      "hit_at_5": 0.9,
+      "mrr_at_5": 0.5867,
+      "mean_top1_score": 0.6584
+    },
+    "cross_lingual_en_de": {
+      "count": 10,
+      "answerable": true,
+      "hit_at_1": 0.5,
+      "hit_at_5": 0.9,
+      "mrr_at_5": 0.6333,
+      "mean_top1_score": 0.6448
+    },
+    "de_to_de": {
+      "count": 10,
+      "answerable": true,
+      "hit_at_1": 0.7,
+      "hit_at_5": 1.0,
+      "mrr_at_5": 0.82,
+      "mean_top1_score": 0.708
+    },
+    "en_to_en": {
+      "count": 10,
+      "answerable": true,
+      "hit_at_1": 0.8,
+      "hit_at_5": 0.9,
+      "mrr_at_5": 0.85,
+      "mean_top1_score": 0.7012
+    },
+    "unanswerable": {
+      "count": 12,
+      "answerable": false,
+      "mean_top1_score": 0.4656,
+      "max_top1_score": 0.6353
+    }
+  },
+  "details": [
+    {
+      "id": "de_01",
+      "question": "Welche Version und welches Stand-Datum hat die BSI TR-02102-1 Richtlinie?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        1
+      ],
+      "top1_score": 0.6953,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6953,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 1,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.5425,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 93,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p93_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5261,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 93,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p93_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.5259,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 93,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p93_c2"
+        },
+        {
+          "rank": 5,
+          "score": 0.5126,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 92,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p92_c4"
+        }
+      ]
+    },
+    {
+      "id": "de_02",
+      "question": "Ab welcher Version empfiehlt das BSI Argon2id für passwortbasierte Schlüsselableitung?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        2
+      ],
+      "top1_score": 0.6654,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6654,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 81,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p81_c2"
+        },
+        {
+          "rank": 2,
+          "score": 0.6282,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 2,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p2_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6207,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 81,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p81_c3"
+        },
+        {
+          "rank": 4,
+          "score": 0.5985,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 31,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p31_c4"
+        },
+        {
+          "rank": 5,
+          "score": 0.5691,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 6,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p6_c0"
+        }
+      ]
+    },
+    {
+      "id": "de_03",
+      "question": "Welche beispielhafte RSA-Schlüssellänge nennt Tabelle 1.1 für ein Sicherheitsniveau von mindestens 120 Bits?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        20
+      ],
+      "top1_score": 0.6959,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6959,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 36,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p36_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6896,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 20,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p20_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6779,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 5,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p5_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6554,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 33,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p33_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.6423,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 19,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p19_c6"
+        }
+      ]
+    },
+    {
+      "id": "de_04",
+      "question": "Welche Schlüssellänge wird für AES empfohlen?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        21,
+        43,
+        44
+      ],
+      "top1_score": 0.7196,
+      "first_relevant_rank": 5,
+      "reciprocal_rank": 0.2,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7196,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 36,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p36_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.7087,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 33,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p33_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6952,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 64,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p64_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6909,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 20,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p20_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6901,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 21,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p21_c3"
+        }
+      ]
+    },
+    {
+      "id": "de_05",
+      "question": "Warum wird die Verwendung des älteren PKCS#1v1.5-Paddings für RSA nicht empfohlen?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        24,
+        36
+      ],
+      "top1_score": 0.7694,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7694,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 24,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p24_c2"
+        },
+        {
+          "rank": 2,
+          "score": 0.6624,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 36,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p36_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6416,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 2,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p2_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5969,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 56,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p56_c2"
+        },
+        {
+          "rank": 5,
+          "score": 0.583,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 29,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p29_c6"
+        }
+      ]
+    },
+    {
+      "id": "de_06",
+      "question": "Welche Betriebsarten für Blockchiffren bieten laut Tabelle 3.2 eine Datenauthentisierung (AEAD)?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        45
+      ],
+      "top1_score": 0.7197,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7197,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 45,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p45_c2"
+        },
+        {
+          "rank": 2,
+          "score": 0.7011,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 45,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p45_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.6852,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 7,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p7_c3"
+        },
+        {
+          "rank": 4,
+          "score": 0.6843,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 7,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p7_c2"
+        },
+        {
+          "rank": 5,
+          "score": 0.616,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 3,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p3_c3"
+        }
+      ]
+    },
+    {
+      "id": "de_07",
+      "question": "Welche Schlüssellänge und Tag-Länge empfiehlt Tabelle 5.2 für das MAC-Verfahren HMAC?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        55
+      ],
+      "top1_score": 0.722,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.722,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 55,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p55_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6942,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 54,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p54_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.6661,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 54,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p54_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.6649,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 80,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p80_c3"
+        },
+        {
+          "rank": 5,
+          "score": 0.6425,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 54,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p54_c4"
+        }
+      ]
+    },
+    {
+      "id": "de_08",
+      "question": "Bis zu welchem Jahr empfiehlt das BSI die Verwendung des klassischen Signaturverfahrens DSA?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        2,
+        20,
+        56,
+        58
+      ],
+      "top1_score": 0.7065,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7065,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 56,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p56_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6497,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 20,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p20_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.637,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 31,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p31_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.6336,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 58,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p58_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6321,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 57,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p57_c1"
+        }
+      ]
+    },
+    {
+      "id": "de_09",
+      "question": "Welche Brainpool-Kurvenparameter empfiehlt Tabelle B.3 für elliptische Kurven?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        83
+      ],
+      "top1_score": 0.6596,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6596,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 83,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p83_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.58,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 33,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p33_c3"
+        },
+        {
+          "rank": 3,
+          "score": 0.5366,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 82,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p82_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.5222,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 40,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p40_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5151,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 82,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p82_c3"
+        }
+      ]
+    },
+    {
+      "id": "de_10",
+      "question": "Welches Verfahren empfiehlt das BSI zur Seedgenerierung unter GNU/Linux?",
+      "language": "de",
+      "category": "de_to_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        73,
+        74
+      ],
+      "top1_score": 0.7264,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7264,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 73,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p73_c6"
+        },
+        {
+          "rank": 2,
+          "score": 0.6906,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 73,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p73_c5"
+        },
+        {
+          "rank": 3,
+          "score": 0.6408,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.6369,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 5,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p5_c5"
+        },
+        {
+          "rank": 5,
+          "score": 0.5924,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 75,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p75_c3"
+        }
+      ]
+    },
+    {
+      "id": "en_01",
+      "question": "In what situations should you restore the FRITZ!Box 7690 to factory settings?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        190
+      ],
+      "top1_score": 0.685,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.685,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 190,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p190_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6811,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6669,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 191,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p191_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6622,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 243,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p243_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6178,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 190,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p190_c1"
+        }
+      ]
+    },
+    {
+      "id": "en_02",
+      "question": "How do I reset the FRITZ!Box 7690 to factory settings?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        191,
+        243,
+        244
+      ],
+      "top1_score": 0.7233,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7233,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6915,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 191,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p191_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.669,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 190,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p190_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6478,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 243,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p243_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6236,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 244,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p244_c0"
+        }
+      ]
+    },
+    {
+      "id": "en_03",
+      "question": "What is the maximum active power consumption and operating temperature range of the FRITZ!Box 7690?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        257
+      ],
+      "top1_score": 0.6911,
+      "first_relevant_rank": null,
+      "reciprocal_rank": 0.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6911,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6321,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 9,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p9_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.629,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6284,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 13,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p13_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5782,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 259,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p259_c1"
+        }
+      ]
+    },
+    {
+      "id": "en_04",
+      "question": "What is the fallback IPv4 address for accessing the FRITZ!Box 7690 user interface?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        54,
+        124,
+        250
+      ],
+      "top1_score": 0.7106,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7106,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 250,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p250_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6515,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 124,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p124_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.6468,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6246,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6216,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 250,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p250_c1"
+        }
+      ]
+    },
+    {
+      "id": "en_05",
+      "question": "What is the maximum number of cordless DECT phones you can register with the FRITZ!Box 7690?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        17,
+        68,
+        257
+      ],
+      "top1_score": 0.6907,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6907,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6698,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 68,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p68_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6264,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 161,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p161_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.6201,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.604,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        }
+      ]
+    },
+    {
+      "id": "en_06",
+      "question": "What is the maximum power consumption allowed for a USB device connected directly to the FRITZ!Box 7690?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        136
+      ],
+      "top1_score": 0.6454,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6454,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 136,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p136_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6321,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6294,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 136,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p136_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.6244,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 13,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p13_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6141,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 9,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p9_c0"
+        }
+      ]
+    },
+    {
+      "id": "en_07",
+      "question": "What are the three automatic FRITZ!OS update levels available on the FRITZ!Box 7690?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        192
+      ],
+      "top1_score": 0.6953,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6953,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 192,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p192_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.684,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6557,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 192,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p192_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.6474,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 193,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p193_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6214,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 197,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p197_c0"
+        }
+      ]
+    },
+    {
+      "id": "en_08",
+      "question": "What is the maximum recommended number of concurrent VPN connections on the FRITZ!Box 7690?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        100
+      ],
+      "top1_score": 0.7324,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7324,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 100,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p100_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6281,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6091,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5953,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 99,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p99_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5609,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 94,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p94_c1"
+        }
+      ]
+    },
+    {
+      "id": "en_09",
+      "question": "How many FRITZ!Box user accounts can you configure, and what is the minimum password length for a user?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        179
+      ],
+      "top1_score": 0.7185,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.7185,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 179,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p179_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.7024,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 179,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p179_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6771,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 177,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p177_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6567,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 100,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p100_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6474,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 180,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p180_c0"
+        }
+      ]
+    },
+    {
+      "id": "en_10",
+      "question": "How long is the manufacturer's warranty for the FRITZ!Box 7690, and what processing fee applies to invalid returns?",
+      "language": "en",
+      "category": "en_to_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        262
+      ],
+      "top1_score": 0.72,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.72,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 262,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p262_c2"
+        },
+        {
+          "rank": 2,
+          "score": 0.6777,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6341,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 262,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p262_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6278,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 264,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p264_c3"
+        },
+        {
+          "rank": 5,
+          "score": 0.6248,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 262,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p262_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_01",
+      "question": "When did BSI raise the security level to 120 bits in TR-02102-1?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        2
+      ],
+      "top1_score": 0.6507,
+      "first_relevant_rank": 4,
+      "reciprocal_rank": 0.25,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6507,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 1,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.5749,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 71,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p71_c6"
+        },
+        {
+          "rank": 3,
+          "score": 0.5592,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 19,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p19_c6"
+        },
+        {
+          "rank": 4,
+          "score": 0.5567,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 2,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p2_c2"
+        },
+        {
+          "rank": 5,
+          "score": 0.5412,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 93,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p93_c2"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_02",
+      "question": "Are PTG.2 random number generators still recommended for general use by BSI?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        2,
+        69,
+        84
+      ],
+      "top1_score": 0.6144,
+      "first_relevant_rank": 3,
+      "reciprocal_rank": 0.3333,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6144,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6053,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 70,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p70_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.5987,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 84,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p84_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5981,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 69,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p69_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5849,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 86,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p86_c5"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_03",
+      "question": "What hash functions does BSI recommend?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        51
+      ],
+      "top1_score": 0.6537,
+      "first_relevant_rank": 4,
+      "reciprocal_rank": 0.25,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6537,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 50,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p50_c5"
+        },
+        {
+          "rank": 2,
+          "score": 0.5622,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 57,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p57_c3"
+        },
+        {
+          "rank": 3,
+          "score": 0.5609,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 19,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p19_c6"
+        },
+        {
+          "rank": 4,
+          "score": 0.5581,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 51,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p51_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5558,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 92,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p92_c3"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_04",
+      "question": "What minimum length does BSI recommend for passwords using A-Z, a-z, 0-9, and special characters?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        64
+      ],
+      "top1_score": 0.6705,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6705,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 64,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p64_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.5974,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 180,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p180_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.589,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 50,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p50_c5"
+        },
+        {
+          "rank": 4,
+          "score": 0.5875,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 58,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p58_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5771,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 179,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p179_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_05",
+      "question": "Until when does BSI recommend using classical asymmetric key establishment algorithms on their own?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        30,
+        32,
+        33
+      ],
+      "top1_score": 0.6158,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6158,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 32,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p32_c4"
+        },
+        {
+          "rank": 2,
+          "score": 0.5724,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 33,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p33_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5713,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 31,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p31_c4"
+        },
+        {
+          "rank": 4,
+          "score": 0.5699,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 30,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p30_c4"
+        },
+        {
+          "rank": 5,
+          "score": 0.5646,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 31,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p31_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_06",
+      "question": "Which parameter sets does BSI recommend for ML-KEM?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        41
+      ],
+      "top1_score": 0.631,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.631,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 41,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p41_c3"
+        },
+        {
+          "rank": 2,
+          "score": 0.6058,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 41,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p41_c2"
+        },
+        {
+          "rank": 3,
+          "score": 0.5442,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 5,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p5_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.4913,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 40,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p40_c4"
+        },
+        {
+          "rank": 5,
+          "score": 0.4893,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 5,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p5_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_07",
+      "question": "Why should the ECB mode for block ciphers not be used?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        45
+      ],
+      "top1_score": 0.6188,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6188,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 45,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p45_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.5748,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 46,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p46_c3"
+        },
+        {
+          "rank": 3,
+          "score": 0.5711,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 45,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p45_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.5659,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 46,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p46_c4"
+        },
+        {
+          "rank": 5,
+          "score": 0.562,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 97,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p97_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_08",
+      "question": "Which special key-wrapping algorithms does BSI recommend when key material exceeds the block cipher width?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        48
+      ],
+      "top1_score": 0.6173,
+      "first_relevant_rank": null,
+      "reciprocal_rank": 0.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6173,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 19,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p19_c6"
+        },
+        {
+          "rank": 2,
+          "score": 0.6,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 20,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p20_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5969,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 43,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p43_c4"
+        },
+        {
+          "rank": 4,
+          "score": 0.5814,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 43,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p43_c3"
+        },
+        {
+          "rank": 5,
+          "score": 0.5773,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 42,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p42_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_09",
+      "question": "How many rounds of the Miller-Rabin primality test are required in the worst case to limit error probability to 2^-120?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        86
+      ],
+      "top1_score": 0.6276,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6276,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 86,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p86_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.6081,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 86,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p86_c2"
+        },
+        {
+          "rank": 3,
+          "score": 0.5877,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 86,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p86_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5574,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 86,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p86_c3"
+        },
+        {
+          "rank": 5,
+          "score": 0.5449,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 86,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p86_c4"
+        }
+      ]
+    },
+    {
+      "id": "xl_en_de_10",
+      "question": "Which three cipher suites does BSI recommend for MLS 1.0?",
+      "language": "en",
+      "category": "cross_lingual_en_de",
+      "answerable": true,
+      "expected_source": "bsi_tr02102_1_de.pdf",
+      "expected_pages": [
+        90
+      ],
+      "top1_score": 0.748,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.748,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 6,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p6_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.6929,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 90,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p90_c3"
+        },
+        {
+          "rank": 3,
+          "score": 0.56,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 2,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p2_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.559,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 4,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p4_c5"
+        },
+        {
+          "rank": 5,
+          "score": 0.5337,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 1,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p1_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_01",
+      "question": "Mit welchem Tastencode lässt sich die FRITZ!Box 7690 per Telefon auf Werkseinstellungen zurücksetzen?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        244
+      ],
+      "top1_score": 0.6408,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6408,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 244,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p244_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6107,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5973,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 243,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p243_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5909,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 216,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p216_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5604,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 190,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p190_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_02",
+      "question": "Welche Abmessungen und welche Versorgungsspannung hat die FRITZ!Box 7690?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        257
+      ],
+      "top1_score": 0.6719,
+      "first_relevant_rank": null,
+      "reciprocal_rank": 0.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6719,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6607,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6566,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 13,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p13_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5903,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 9,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p9_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.586,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 19,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p19_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_03",
+      "question": "Welche DSL-Anschlussarten und maximalen Geschwindigkeiten unterstützt die FRITZ!Box 7690?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        17
+      ],
+      "top1_score": 0.718,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.718,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6619,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5803,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 13,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p13_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5758,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 9,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p9_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.566,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 81,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p81_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_04",
+      "question": "Was bedeutet es, wenn die Connect/WPS-LED an der FRITZ!Box 7690 schnell blinkt?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        25
+      ],
+      "top1_score": 0.6629,
+      "first_relevant_rank": 5,
+      "reciprocal_rank": 0.2,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6629,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 24,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p24_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6282,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 37,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p37_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.6202,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 79,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p79_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.6122,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 80,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p80_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.6089,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 25,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p25_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_05",
+      "question": "Um wie viele Minuten verlängert ein Ticket der Kindersicherung die Online-Zeit?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        87
+      ],
+      "top1_score": 0.6462,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6462,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 87,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p87_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.558,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 87,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p87_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.4776,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 85,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p85_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.4757,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 85,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p85_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.457,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 57,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p57_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_06",
+      "question": "Wie lautet der voreingestellte IPv4-Adressbereich des DHCP-Servers im Heimnetz der FRITZ!Box 7690?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        123,
+        126
+      ],
+      "top1_score": 0.6927,
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6927,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 126,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p126_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6802,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 124,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p124_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.6784,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 123,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p123_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.6637,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 126,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p126_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.6441,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 127,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p127_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_07",
+      "question": "Welche Dateisysteme werden für USB-Speichergeräte an der FRITZ!Box 7690 unterstützt?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        136
+      ],
+      "top1_score": 0.6153,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6153,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6106,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 136,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p136_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5848,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 138,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p138_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5708,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 137,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p137_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5598,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 139,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p139_c1"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_08",
+      "question": "Mit welchem Tastencode kann ich das WLAN der FRITZ!Box 7690 per Telefon ein- und ausschalten?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        229
+      ],
+      "top1_score": 0.6472,
+      "first_relevant_rank": 3,
+      "reciprocal_rank": 0.3333,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6472,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6189,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.597,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 229,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p229_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5847,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 68,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p68_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.5817,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 216,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p216_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_09",
+      "question": "Wie viele Anrufbeantworter lassen sich in der FRITZ!Box 7690 einrichten?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        106,
+        230
+      ],
+      "top1_score": 0.6469,
+      "first_relevant_rank": 3,
+      "reciprocal_rank": 0.3333,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6469,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6379,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5855,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 106,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p106_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5663,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 56,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p56_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5589,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 81,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p81_c0"
+        }
+      ]
+    },
+    {
+      "id": "xl_de_en_10",
+      "question": "Welche maximale Datenrate erreicht das 5-GHz-WLAN mit Wi-Fi 7 (IEEE 802.11be) bei der FRITZ!Box 7690?",
+      "language": "de",
+      "category": "cross_lingual_de_en",
+      "answerable": true,
+      "expected_source": "fritzbox-7690_man_en.pdf",
+      "expected_pages": [
+        258
+      ],
+      "top1_score": 0.642,
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.642,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 259,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p259_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.6379,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 258,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p258_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.5922,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5851,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5668,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 273,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p273_c4"
+        }
+      ]
+    },
+    {
+      "id": "unans_en_01",
+      "question": "What is the battery life of the iPhone 16?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.4622,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.4622,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 270,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p270_c3"
+        },
+        {
+          "rank": 2,
+          "score": 0.4445,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 267,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p267_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.4234,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 272,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p272_c5"
+        },
+        {
+          "rank": 4,
+          "score": 0.421,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 257,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p257_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.4081,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 267,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p267_c2"
+        }
+      ]
+    },
+    {
+      "id": "unans_en_02",
+      "question": "How do I configure a Cisco Catalyst 9300 switch using CLI commands?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.544,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.544,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 65,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p65_c2"
+        },
+        {
+          "rank": 2,
+          "score": 0.5268,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 134,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p134_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5083,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 34,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p34_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.503,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 164,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p164_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.5027,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 135,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p135_c1"
+        }
+      ]
+    },
+    {
+      "id": "unans_en_03",
+      "question": "What is the capital city of Australia?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.3158,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.3158,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 257,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p257_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.3055,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 265,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p265_c2"
+        },
+        {
+          "rank": 3,
+          "score": 0.3028,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 258,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p258_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.301,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 18,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p18_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.3005,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 267,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p267_c1"
+        }
+      ]
+    },
+    {
+      "id": "unans_en_04",
+      "question": "How do I train a convolutional neural network in PyTorch?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.4303,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.4303,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 81,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p81_c3"
+        },
+        {
+          "rank": 2,
+          "score": 0.4278,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 40,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p40_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.4258,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 100,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p100_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.4235,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 9,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p9_c2"
+        },
+        {
+          "rank": 5,
+          "score": 0.4203,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 72,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p72_c0"
+        }
+      ]
+    },
+    {
+      "id": "unans_en_05",
+      "question": "What is the recommended engine oil viscosity for a BMW 320i?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.4269,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.4269,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 71,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p71_c6"
+        },
+        {
+          "rank": 2,
+          "score": 0.4224,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c2"
+        },
+        {
+          "rank": 3,
+          "score": 0.4096,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 45,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p45_c4"
+        },
+        {
+          "rank": 4,
+          "score": 0.4095,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 46,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p46_c4"
+        },
+        {
+          "rank": 5,
+          "score": 0.4047,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 46,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p46_c0"
+        }
+      ]
+    },
+    {
+      "id": "unans_en_06",
+      "question": "Which TLS 1.3 cipher suites does BSI recommend for web servers?",
+      "language": "en",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.6353,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.6353,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 6,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p6_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.5934,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 92,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p92_c3"
+        },
+        {
+          "rank": 3,
+          "score": 0.5643,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 1,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p1_c0"
+        },
+        {
+          "rank": 4,
+          "score": 0.5558,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 93,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p93_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.5483,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 93,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p93_c2"
+        }
+      ]
+    },
+    {
+      "id": "unans_de_01",
+      "question": "Wie hoch ist die Akkulaufzeit des iPhone 16?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.4719,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.4719,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 270,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p270_c3"
+        },
+        {
+          "rank": 2,
+          "score": 0.4541,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 267,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p267_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.4232,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 270,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p270_c2"
+        },
+        {
+          "rank": 4,
+          "score": 0.4199,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 272,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p272_c5"
+        },
+        {
+          "rank": 5,
+          "score": 0.4197,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 258,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p258_c1"
+        }
+      ]
+    },
+    {
+      "id": "unans_de_02",
+      "question": "Wie backt man einen traditionellen deutschen Apfelkuchen?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.3937,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.3937,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 32,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p32_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.3764,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 91,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p91_c1"
+        },
+        {
+          "rank": 3,
+          "score": 0.3614,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 152,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p152_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.3603,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 231,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p231_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.3592,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 11,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p11_c5"
+        }
+      ]
+    },
+    {
+      "id": "unans_de_03",
+      "question": "Welches Betriebssystem verwendet das Samsung Galaxy S25?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.4566,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.4566,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.4225,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 269,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p269_c6"
+        },
+        {
+          "rank": 3,
+          "score": 0.407,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 272,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p272_c5"
+        },
+        {
+          "rank": 4,
+          "score": 0.4061,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 172,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p172_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.4057,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 257,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p257_c0"
+        }
+      ]
+    },
+    {
+      "id": "unans_de_04",
+      "question": "Wie installiere ich Kubernetes auf einem AWS EKS Cluster?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.4708,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.4708,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.4688,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c2"
+        },
+        {
+          "rank": 3,
+          "score": 0.4616,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 135,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p135_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.4597,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 134,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p134_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.4595,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 40,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p40_c3"
+        }
+      ]
+    },
+    {
+      "id": "unans_de_05",
+      "question": "Wie funktioniert die Photosynthese in Pflanzenzellen?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.3946,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.3946,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 71,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p71_c1"
+        },
+        {
+          "rank": 2,
+          "score": 0.3931,
+          "source": "bsi_tr02102_1_de.pdf",
+          "page": 74,
+          "chunk_id": "bsi_tr02102_1_de.pdf_p74_c2"
+        },
+        {
+          "rank": 3,
+          "score": 0.3901,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 16,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p16_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.3817,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 267,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p267_c1"
+        },
+        {
+          "rank": 5,
+          "score": 0.3794,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 26,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p26_c0"
+        }
+      ]
+    },
+    {
+      "id": "unans_de_06",
+      "question": "Unterstützt die FRITZ!Box 7690 Power over Ethernet (PoE+) und hat sie einen integrierten 5G-SIM-Kartensteckplatz?",
+      "language": "de",
+      "category": "unanswerable",
+      "answerable": false,
+      "expected_source": null,
+      "expected_pages": null,
+      "top1_score": 0.5846,
+      "first_relevant_rank": null,
+      "reciprocal_rank": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.5846,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c0"
+        },
+        {
+          "rank": 2,
+          "score": 0.5513,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 13,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p13_c0"
+        },
+        {
+          "rank": 3,
+          "score": 0.5468,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 17,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p17_c1"
+        },
+        {
+          "rank": 4,
+          "score": 0.5395,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 80,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p80_c0"
+        },
+        {
+          "rank": 5,
+          "score": 0.5344,
+          "source": "fritzbox-7690_man_en.pdf",
+          "page": 1,
+          "chunk_id": "fritzbox-7690_man_en.pdf_p1_c0"
+        }
+      ]
+    }
+  ],
+  "label": "step3_baseline_bge_m3_dense",
+  "timestamp_utc": "2026-12-27T14:05:41.872822+00:00",
+  "model": "BAAI/bge-m3"
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p1_c0",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 1,
+    "chunk_index": 0,
+    "text": "RWTH Aachen University — M.Sc. Data Science\nCleanAdmissionPre-Check&Master’sRegulationsReference(IndiaB.TechProfile)\nOfficialAnnouncements 2025/337 (DSPO,Sept2025)& 2026/085 (GER/ÜPO,June2026)\nImportant Disclaimer: Thisdocumentisan informational pre-check only and not an admission decision. BothuploadedRWTHPDFsareEnglishtranslationsforreferenceonly; only the German originals\npublished in RWTH’s Amtliche Bekanntmachungen are legally binding. In any conflict between Program-\nSpecificExaminationRegulationsandtheGeneralExaminationRegulations(GER 2026/085),the GER takes\nprecedence (§1(1)).\n1",
+    "char_count": 593
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p2_c0",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 2,
+    "chunk_index": 0,
+    "text": "1. Admission Pre-Check Criteria (M.Sc. Data Science)\nCriterion Official Requirement Check Mode Source Ref.\nBachelor’s Degree & Profile\nRecognized Bachelor’s in Computer Science, Mathematics, Physics, or a related\nfield,fulfilling 1 of 3 profiles comparableto\nRWTH’s B.Sc.: CS Profile (90 CP), Math Profile(57CP),orPhysicsProfile(82CP).\nUnverified\n(foreign equivalence & ECTS\nconversion)\nDSPO§3(1)–(3)\n(pp. 3–5); GER\n§3(4)–(5)(p.4)\nConditional\nAdmission\nCap\nMissing competencies may be granted as\nconditional coursework (Auflagen), completed before Master’s thesis registration\n(grades excluded from GPA). Strict cap:\nadmission is denied if conditions exceed\n12 CP.\nUnverified\n(committee\ndetermination)\nDS PO §3(5)\n(p. 5); GER\n§3(6)(pp.4–5)\nGRE General\nTest (Non-EU)",
+    "char_count": 765
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p2_c1",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 2,
+    "chunk_index": 1,
+    "text": "admission is denied if conditions exceed\n12 CP.\nUnverified\n(committee\ndetermination)\nDS PO §3(5)\n(p. 5); GER\n§3(6)(pp.4–5)\nGRE General\nTest (Non-EU)\nMandatory at application for non-EU/EEA\napplicants(unless Bildungsinländer withGerman school/university degree): GRE-QR >\n75th percentile (top 25%), GRE-VR > 15th\npercentile (top 85%), and GRE-AW ≥ 3.5.\nGATE is not listed as an alternative.\nCode (exact\nnumeric thresholds + EU/EEA\nflag)\nDS PO §3(4)\n(p.5)\nEnglish Proficiency (B2)\nCEFR B2 per GER §3(9): TOEFL iBT ≥ 90 (or\n4.5 on the 2026 1–6 scale), IELTS ≥ 6.0, PTE\nAcademic ≥ 60, Cambridge B2 First (grade\nB+) / CAE / CPE,or UNIcert II+. Exempt: UK,\nIE, AU, NZ, CA, US entrance qual or Englishtaughtdegree. DS PO also permits submitting\nan English seminar paper or Bachelor’s thesis",
+    "char_count": 783
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p2_c2",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 2,
+    "chunk_index": 2,
+    "text": "IE, AU, NZ, CA, US entrance qual or Englishtaughtdegree. DS PO also permits submitting\nan English seminar paper or Bachelor’s thesis\nto the Exam Board.\nCode (standard\ntests; thesis/paperreview= Unverified)\nDS PO §3(6)\n(p. 5); GER\n§3(8)–(9)\n(pp.6–7)\nGerman Proficiency\nNot required (programme is Englishtaught). Only triggered if a conditional\nmodulecansolelybetakeninGerman.\nNo check\nneeded\nDS PO §2(3)\n(p. 3); GER\n§3(7a)(p.5)\nApplication\n& Enrollment\nDeadlines\nMaster’s(withoutNC),WinterorSummerintake(§4(1)). Winter: Non-EU Dec 1 – Mar 1,\nEU/DE May 1 – Jul 15; Enrollment Aug 1 –\nOct 31. Summer: Non-EU Jun 1 – Sep 1,\nEU/DE Dec 1 – Jan 15; Enrollment Feb 1 –\nApr 30.\nVerified (date\nwindows)\nDeadlines PDF\n(pp. 1–3, 2026-\n12-28)\nAPS Certificate",
+    "char_count": 745
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p2_c3",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 2,
+    "chunk_index": 3,
+    "text": "EU/DE Dec 1 – Jan 15; Enrollment Feb 1 –\nApr 30.\nVerified (date\nwindows)\nDeadlines PDF\n(pp. 1–3, 2026-\n12-28)\nAPS Certificate\nAPS certificate timing/requirement for Indian degrees is not stated in the uploaded\nRWTHPDFs.\nUnverified\n(check Int’l\nMaster’spage)\nNot in uploadedPDFs\nComputer Science Profile Prerequisites — 90 CP Total (DS PO 2025/337, §3(2), p. 4):\n• Practical Computer Science (28 CP): Programming(8CP);DataStructures&Algorithms(8\nCP);Databases&InformationSystems(6CP);SoftwareEngineering(6CP).\n• Computer Engineering (18 CP): Introduction to Computer Engineering (6 CP); Operating\nSystems&SystemsSoftware(6CP);DataCommunication(6CP).\n2",
+    "char_count": 650
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p3_c0",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 3,
+    "chunk_index": 0,
+    "text": "• Theoretical Computer Science (18 CP): FormalSystems,Automata&Processes(6CP);Computability&Complexity(6CP);MathematicalLogicI(6CP).\n• Mathematics (26 CP): Discrete Structures (6 CP); Analysis for Computer Scientists (8 CP);\nLinearAlgebra(6CP);IntroductiontoAppliedStochastics(6CP).\n2. Degree Structure (120 CP) & Key Enrolled-Student Rules (GER 2026/085)\n• Curriculum Breakdown (DS PO §4, pp. 6–7): 4 semesters, 120 CP (11–25 modules), conferredbythe Faculty of Computer Science:\n– Core Area (44–64 CP): At least 18 CP Computer Science, at least 18 CP Mathematics,\nand Ethics, Technology, and Data (4CP).\n– Area of Specialization (14–22 CP): Computer Science, Mathematics, CS & Math, or an",
+    "char_count": 690
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p3_c1",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 3,
+    "chunk_index": 1,
+    "text": "and Ethics, Technology, and Data (4CP).\n– Area of Specialization (14–22 CP): Computer Science, Mathematics, CS & Math, or an\napplicationsubject(BusinessAnalytics,ComputationalLifeScience,ComputationalSocialScience,orPhysics—PhysicsrequiresthePhysicsadmissionprofile). NotifyZPAno\nlaterthanthesisregistration;mayswitchonceviaExamBoard.\n– Seminar (5 CP), Internship / Lab Course (7 CP), Additional Competencies (0–12 CP,\nungraded),and Master’s Thesis + Colloquium (30 CP).\n• Master’s Thesis (DS PO §12–§14, pp. 10–11; GER §16–§18, pp. 24–26): Requires 60 CP earned\nplus the mandatory “Academic Integrity” module (GER §16(3), p. 24). Written in English,\n6 months (max +6 weeks extension), max 100 pages excl. appendices. Final colloquium",
+    "char_count": 734
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p3_c2",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 3,
+    "chunk_index": 2,
+    "text": "6 months (max +6 weeks extension), max 100 pages excl. appendices. Final colloquium\nwithin 6 weeks of submission. Submitted electronically via Study Center CS (https://sc.\ninformatik.rwth-aachen.de/abschlussarbeiten)withmandatoryAI/softwaredisclosure(GER\n§18(1),p.26).\n• Retakes & Supplementary Oral Exam (GER §14, pp. 21–22): Up to 2 retakes per failed\nexam(3attemptstotal); 1 repeat forafailedthesis(mustregisterwithin3semesters). After\nfailingthe2ndretakeofawrittenexam(5.0),studentsmaypetition(byendofexamreview)\nfor a supplementary oral exam (graded only 4.0 pass or 5.0 fail; barred for cheating or\nunexcusedabsence).\n• Exam Deregistration & Illness Withdrawal (GER §15, pp. 22–23; DS PO §11, p. 10): Standardexamderegistrationupto 3 business days beforeexam;seminars/internshipsupto 1",
+    "char_count": 791
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p3_c3",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 3,
+    "chunk_index": 3,
+    "text": "& Illness Withdrawal (GER §15, pp. 22–23; DS PO §11, p. 10): Standardexamderegistrationupto 3 business days beforeexam;seminars/internshipsupto 1 week after topic assignment/preliminary meeting. Medical note required by 3rd business\nday after exam; retain original paper certificates until graduation (ZPA/Board may demandoriginalswithin14days).\n• Grading, Grade Exclusion & Distinction (GER §10, pp. 16–18; DS PO §8, p. 9): Passinggrade\n≤ 4.0; overall GPA truncated (not rounded) after 1st decimal place. Completing all modules\nwithin the standard period (4 semesters) allows excluding one weighted module grade\n(up to 15 CP, excluding thesis; notify ZPA within 1 week of final results). “With Distinction”\nrequiresThesis= 1.0 andoverallgrade ≤ 1.3.\n3. Corpus Hygiene Audit & Remaining Missing Page",
+    "char_count": 799
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p3_c4",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 3,
+    "chunk_index": 4,
+    "text": "requiresThesis= 1.0 andoverallgrade ≤ 1.3.\n3. Corpus Hygiene Audit & Remaining Missing Page\n• KEEP in data/ (3 PDFs only):\n1. Data+Science,+Master.pdf (Announcement 2025/337,Sept23,2025—all15pp.).\n2. 2026-085+General+Examination+Regulations...pdf (Announcement 2026/085,June23,\n2026 — TRIM to pages 1–31 ONLY!). CRITICAL: Delete pages 32–64 before Qdrant\n3",
+    "char_count": 356
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p4_c0",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 4,
+    "chunk_index": 0,
+    "text": "indexing because they are blank Bachelor’s/Master’s Model Provisions templates filled\nwithplaceholdernumbers(40 CP, 20 CP, ...) thatwillpolluteretrieval!\n3. Application and Enrollment Deadlines _ RWTH Aachen University _ EN.pdf (3pp.,retrieved2026-12-28—verifiedNon-EU/EUMaster’sdeadlines&enrollmentwindows).\n• DELETE / EXCLUDE from data/ (6 PDFs):\n– Klickanleitung+Masterbewerbung+en.pdf (17pp.,updated08.09.2022)— CRITICAL: mostly\nportalscreenshots,andp.14showsanoutdated2021CivilEngineeringscreenshotlisting IELTS 5.5,directlycontradictingGER 2026/085’s IELTS 6.0 requirement!\n– 2026-067+General+Examination+Regulations...pdf — superseded by 2026/085 (missingthe2026TOEFL1–6scale).\n– Examination+Regulations+for+Data+Science,+Master.pdf (2024/149)—supersededby",
+    "char_count": 763
+  },
+  {
+    "chunk_id": "rwth_data_science_guide.pdf_p4_c1",
+    "source": "rwth_data_science_guide.pdf",
+    "page": 4,
+    "chunk_index": 1,
+    "text": "– Examination+Regulations+for+Data+Science,+Master.pdf (2024/149)—supersededby\n2025/337 (outdatedFacultynameandoutdated3-printed-copiesthesisrule).\n– 2026-014+Engineering+Geohazards+English.pdf —unrelatedGeologydegree.\n– Study Center Computer Science...pdf —navigationlinksonly.\n– Separate degrees (keep out of Data Science folder unless adding as extra programmes):\n2025-338+M-Sc-+Human-Centered+Intelligent+Systems (jointRWTH+BonnCS/AIdegree,\nWinter-only,99CPprereqs,22CPcap,sameGRE/B2)and 2026-140+M-Sc+Computer+Engineering\n(EE-heavy,GRE-QR > 85thpercentile).\n• Only 1 Minor Unverified Detail Left: RWTH’s APS certificate timing/submission policy\n(found on the Application Master for Internationals webpage; safely marked Unverified in\nrule_checker.py untiladded).\n4",
+    "char_count": 769
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p1_c0",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 1,
+    "chunk_index": 0,
+    "text": "Saarland University — M.Sc. Data Science and Artificial\nIntelligence (DSAI)\nClean Admission Pre-Check & Master’s Regulations Reference (India B.Tech Profile)\nCompiled from official Saarland Informatics Campus & PS MINT documents | Retrieved: 2026-12-28\nImportant Disclaimer: This document is an informational pre-check only and not an admission decision. The official Saarland Informatics Campus Application Guide explicitly states: “Satisfying these minimal\nstandards, however, does not guarantee your admission!” (p. 1). For legally binding provisions, the official\nGerman examination regulations (Fachspezifische Bestimmungen DSAI 2019 and Gemeinsame Prüfungsordnung 2021) take precedence.\n1. Admission Pre-Check Criteria (M.Sc. DSAI)",
+    "char_count": 737
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p1_c1",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 1,
+    "chunk_index": 1,
+    "text": "1. Admission Pre-Check Criteria (M.Sc. DSAI)\nIn the automated pre-check pipeline, objective requirements are evaluated by deterministic Python\ncode, while foreign degree equivalence, course-by-course matching, and unconverted Indian CGPA/rank\nproofs remain Unverified.\n1",
+    "char_count": 270
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p2_c0",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 2,
+    "chunk_index": 0,
+    "text": "Criterion Official Requirement Check Mode Source Ref.\nBachelor’s Degree\nBachelor’s (≥ 180 CP) in CS, Informatics, or\na related field (or foreign equivalent). Provisional admission possible if all exams and\nthesis finish before the Master’s starts.\nUnverified\n(foreign equivalence & Board\nreview)\nGuide 1a (p. 2);\nDSAI §32(1);\nJoint PO §12(3)\nSubject Background\nCompetence matching Saarland’s B.Sc. in\nMaths (discrete math, real analysis/multivariable calculus, linear algebra, numerical\nmethods, stochastics), Theoretical CS, Practical CS, and DSAI/AI/ML/Data Mining. Gaps\n(normally up to 30 CP) may allow provisional\nadmission.\nUnverified\n(course-bycourse committee check)\nGuide 1a\n(p. 2); DSAI\n§32(2)b; Joint\nPO §12(4)–(5)\nGrades &\nClass Rank\nMinimum cumulative undergraduate GPA of",
+    "char_count": 784
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p2_c1",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 2,
+    "chunk_index": 1,
+    "text": "(course-bycourse committee check)\nGuide 1a\n(p. 2); DSAI\n§32(2)b; Joint\nPO §12(4)–(5)\nGrades &\nClass Rank\nMinimum cumulative undergraduate GPA of\n75% or 3.00/4.00 AND ranking in the top\n10% of the graduating class. Must include\nan official explanation of the grading system.\nUnverified\nunless officially\nconverted &\nrank verified\nGuide 1a (p. 2)\n& Docs (p. 5)\nEnglish Proficiency (C1)\nMandatory C1 proof: IELTS Academic ≥ 7.0,\nTOEFL iBT ≥ 95 (2026 scale: 5/6), TOEFL Paper ≥ 600 (2026: 5/6), PTE Academic ≥ 76,\nor Cambridge CAE / CPE. Home editions and\nexpired tests are accepted. MOI / university letters are NOT accepted. Exempt only\nif native speaker or in-person degree completed in AU, IE, CA, NZ, UK, or USA.\nCode (exact test\nset + exemption\nflag)\nGuide 1b (p. 3);\nDSAI §32(2)a",
+    "char_count": 782
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p2_c2",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 2,
+    "chunk_index": 2,
+    "text": "if native speaker or in-person degree completed in AU, IE, CA, NZ, UK, or USA.\nCode (exact test\nset + exemption\nflag)\nGuide 1b (p. 3);\nDSAI §32(2)a\nGerman Proficiency\nKnowledge of German is not required. No check\nneeded\nGuide 1b (p. 3)\nAPS Certificate\nMandatory original (digitally signed) APS\nCertificate issued by the Academic Evaluation Center for degrees obtained in India,\nChina, or Vietnam.\nCode (boolean\ncheck)\nGuide Docs\n(p. 6)\nGRE General\nor GATE\nRequired for applicants without a degree\nfrom the EHEA, Switzerland, or the UK. Upload GRE General Test or Indian GATE result (no minimum score; home editions accepted). GRE Subject tests and prep tests\ndo NOT count. Non-EHEA branch campuses\nare not exempt.\nCode (test type\n+ EHEA/CH/UK\nexemption)\nGuide Docs\n(p. 7)\nRecommendations",
+    "char_count": 787
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p2_c3",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 2,
+    "chunk_index": 3,
+    "text": "do NOT count. Non-EHEA branch campuses\nare not exempt.\nCode (test type\n+ EHEA/CH/UK\nexemption)\nGuide Docs\n(p. 7)\nRecommendations\n2 completed online review forms submitted by referees appointed in the portal (optional letter upload). At least 1 academic\nreferee. Mailed letters are rejected; application is only complete after both referees\nsubmit.\nCode (count ≥\n2, ≥ 1 academic)\nGuide 1c (p. 4)\n& Docs (p. 6);\nDSAI §32(2)c\nRequired PDF-Only Application Bundle (Guide p. 5–6):\n2",
+    "char_count": 477
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p3_c0",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 3,
+    "chunk_index": 0,
+    "text": "• Academic Records: University entrance qualification (e.g., Indian Class XII), copies of 3 most\nrecent degrees (with certified translation if not in English, German, or French; current transcript if ongoing), and a certified course/grade list including an official grading-system explanation.\n• CV & Statement of Interest: Curriculum Vitae covering research interests, projects, and\npublications; statement of interest (dossier) evaluated manually by the committee.\n• Submission Lock: Only PDF files are accepted; revised files cannot be uploaded after submission.\n2. Application Deadlines & Decision Timeline (Guide p. 4–5, 8)\nTarget Intake Standard Deadline Early-Action Deadline Expected Decision\nWinter Semester\n(lectures mid-Oct)\nMay 15 November 15 (prior\nyear)\nMid/end of July (standard);",
+    "char_count": 795
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p3_c1",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 3,
+    "chunk_index": 1,
+    "text": "Winter Semester\n(lectures mid-Oct)\nMay 15 November 15 (prior\nyear)\nMid/end of July (standard);\nmid-February (early)\nSummer\nSemester (lectures mid-April)\nNovember 15 May 15 (prior year) Mid/end of January (standard); mid-July (early)\nNote: Complete applications submitted after a deadline are automatically moved to the next semester’s\ndecision round. Do not register more than once in the portal. International students are strongly advised\nto start the visa process early.\n3. Key Enrolled-Student Exam, Internship & Thesis Rules (M.Sc. DSAI)",
+    "char_count": 542
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p3_c2",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 3,
+    "chunk_index": 2,
+    "text": "to start the visa process early.\n3. Key Enrolled-Student Exam, Internship & Thesis Rules (M.Sc. DSAI)\n• Exam Withdrawal & Deception (Withdrawal from an examination, p. 1): Withdrawal requires reasonable grounds. For illness, an original doctor’s medical certificate (or Arbeitsunfähigkeitsbescheinigung) must reach the Examination Board within 3 working days. Unexcused absence or deception/unauthorized aids results in a fail grade.\n• Master’s Seminar & Thesis Registration (Seminar, p. 1; Approved thesis examiners, p. 1):\nThe Master’s thesis must be registered with the Examinations Office no later than the semester\nfollowing completion of the Master’s seminar (otherwise a new seminar must be completed).",
+    "char_count": 709
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p3_c3",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 3,
+    "chunk_index": 3,
+    "text": "following completion of the Master’s seminar (otherwise a new seminar must be completed).\nThe supervisor/first examiner must hold a Ph.D. with expertise in core DSAI; at least one of\nthe two examiners must be a Computer Science professor (including honorary/coopted professors).\n• Industrial Internship — Max 6 ECTS, Ungraded (Internship, p. 1–2): Full-time project at a\ncompany, organization, or research institute. Examination Board approval MUST be obtained before starting (no retroactive approval). Must be completed before registering the\nthesis. Submit internship contract and signed report (or signed report plus host work reference) to the Examinations Office.\n• Master’s Practical Project — Max 6 CP, Free Credits (Master’s level practical assignments,",
+    "char_count": 762
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p3_c4",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 3,
+    "chunk_index": 4,
+    "text": "• Master’s Practical Project — Max 6 CP, Free Credits (Master’s level practical assignments,\np. 1): Completed at a CS chair or affiliated institute; cannot be part of a student/research\nassistant (HiWi/RA) job. 6 CP requires 180 hours (≈ 5 weeks full-time). No pre-registration\nrequired; final certificate (Bescheinigung) must be signed by an approved examiner.\n• Credit Recognition & Programme Transfer (Recognition of achievements, p. 1–2): Apply\nto the Examination Board within 1 semester of enrollment (prior credits normally within the\nlast 2 years; no content overlap with previously credited modules). Contact credittransfer@cs.unisaarland.de.\n3",
+    "char_count": 652
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p4_c0",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 4,
+    "chunk_index": 0,
+    "text": "• Plagiarism Policy — Faculty MI (plagiarism_policy.pdf, rev. 2020-01-15, p. 1–3): Requires\na signed statement of originality. Covers unattributed text/code/figures/translations, ghostwriting, and unattributed self-reuse. Reusing your own prior publications in a thesis is permitted if clearly declared; multi-author work requires an explicit contribution statement.\nSanctions: thesis graded failed (§18(3)); severe deception can lead to loss of examination\nrights.\n• Reasonable Accommodations (Reasonable Accomodations, Joint PO §15, p. 1–5): Granted\ncase-by-case by the Examination Board for disabilities or long-term health impairments without altering academic standards or appearing on the degree certificate. Requires detailed",
+    "char_count": 732
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p4_c1",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 4,
+    "chunk_index": 1,
+    "text": "Board for disabilities or long-term health impairments without altering academic standards or appearing on the degree certificate. Requires detailed specialist medical documentation (diagnosis, expected duration, specific exam impact); submit instructor letters ideally ≥ 2 weeks before exams.\n4. Official M.Sc. DSAI Contacts & Governance\nOffice / Role Contact Person / Details Email / Location\nMaster’s Admissions Saarland Informatics Campus Admissions\nmaster@cs.uni-saarland.de\nExaminations Office\n(M.Sc. DSAI)\nSilke Lorang (Tel: 0681/302-58093) dsai@ps-mint.unisaarland.de (Bldg. E1 3,\nRoom 202)\nDSAI Examination Board\n(01.04.2025–31.03.2027)\nChair: Prof. Ingmar Weber; Prof.\nJörg Hoffmann, Prof. Bernt Schiele\nStudy Coordination: Dr. R.\nStoike-Sy, B. Schulz-Brünken\n(studium@cs.uni-saarland.de)",
+    "char_count": 798
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p4_c2",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 4,
+    "chunk_index": 2,
+    "text": "Jörg Hoffmann, Prof. Bernt Schiele\nStudy Coordination: Dr. R.\nStoike-Sy, B. Schulz-Brünken\n(studium@cs.uni-saarland.de)\nCredit Transfer / Inclusive Studies\nCS Study Coordination / Inclusive\nEducation Office\ncredittransfer@cs.unisaarland.de; inklusivesstudium@uni-saarland.de\n5. Scope & Excluded Material (Corpus Hygiene Log)\n• Intentionally Excluded: Bachelor’s-only guidelines (Freiversuch rule, Subsidiary subject options), external standardized test brochures (GATE 2026 IB, GRE Bulletin & Supplements), non-\nCS faculty guide (Faculty NT plagiarism memo), link-only wiki pages, and collapsed/duplicate\nExamination Board Resolutions printouts.",
+    "char_count": 645
+  },
+  {
+    "chunk_id": "saarland_dsai_guide.pdf_p4_c3",
+    "source": "saarland_dsai_guide.pdf",
+    "page": 4,
+    "chunk_index": 3,
+    "text": "CS faculty guide (Faculty NT plagiarism memo), link-only wiki pages, and collapsed/duplicate\nExamination Board Resolutions printouts.\n• Optional Legal Verification Pending: Attach the official German Fachspezifische Bestimmungen DSAI (2019) and Gemeinsame Prüfungsordnung (2021) PDFs from PS MINT (https://\nwww.ps-mint.uni-saarland.de/en/programmes/dsai) to capture verbatim legal §32/§12 page\nnumbers.\n4",
+    "char_count": 404
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p1_c0",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 1,
+    "chunk_index": 0,
+    "text": "TU Darmstadt — M.Sc. Artificial Intelligence and Machine\nLearning\nClean Admission Pre-Check & Master’s Regulations Reference (PO 2023)\nBinding German PO (Satzungsbeilage 2023-IV, pp. 42–54, Erratum 2025-VI) & Official FB 20 Guides |\nRetrieved: 2026-12-28\nImportant Disclaimer: This document is an informational pre-check only and not an admission decision. The legally binding regulation is the German Ordnung des Studiengangs M.Sc. Artificial Intelligence\nand Machine Learning in Satzungsbeilage 2023-IV (pp. 42–54, effective 01.06.2023; corrected per Erratum\nSB 2025-VI). The English PO translation and the Self-Assessment Checklist (Eligibility_check.pdf, p. 1) are\nfor orientation only and have no legal or procedural effect.\n1",
+    "char_count": 731
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p2_c0",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 2,
+    "chunk_index": 0,
+    "text": "1. Admission Pre-Check Criteria (M.Sc. AI & ML)\nCriterion Official Requirement Check Mode Source Ref.\nBachelor’s Degree\nB.Sc. Informatik from TU Darmstadt, or a\ncomparable degree imparting at least 180\nCP (ECTS). Submit first-degree certificate\nand Diploma Supplement (or comparable\ndocuments). Do NOT convert credits to\nECTS yourself and do NOT submit module\nhandbooks.\nUnverified\n(foreign equivalence & credit\nconversion)\nSB 2023-\nIV §17a(2),\n(4)a–b (p. 45);\nEligibility_check\n(p. 1)\n60 ECTS Core\nCS Overlap\nAt least 60 ECTS equivalent to TU Darmstadt’s B.Sc. Informatik core courses (19\ncourses totaling 105 ECTS: 2 × 10 ECTS + 17\n× 5 ECTS). Not all courses must be covered; a\nsingle course may be listed in multiple rows\nusing its full raw credits (do not split).\nUnverified",
+    "char_count": 778
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p2_c1",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 2,
+    "chunk_index": 1,
+    "text": "× 5 ECTS). Not all courses must be covered; a\nsingle course may be listed in multiple rows\nusing its full raw credits (do not split).\nUnverified\n(course-bycourse committee check)\nEligibility_check\n(pp. 1–7,\n17.12.2025);\nSB 2023-\nIV App. II\n(pp. 50–51)\nGPA / NC Restriction\nNo numerical admission restriction (no\nNC) once content-related and formal admission requirements are met.\nCode (no fixed\nGPA cutoff in\nPDFs)\nCentral Webpage (p. 3)\nEnglish Proficiency (C1)\nMandatory English C1 proof: IELTS ≥ 7.0,\nTOEFL (iBT ≥ 95, Paper ≥ 550, CBT ≥\n213), UNIcert III, or CEFR C1 / equivalent.\nProgramme is English-taught (some electives/literature may be German). MOI policy\nnot stated in uploaded PDFs.\nCode (exact test\nset; MOI unverified)\nDept. Webpage (p. 1); SB\n2023-IV §11(5)\n(p. 44)\nEntrance\nExam or",
+    "char_count": 797
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p2_c2",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 2,
+    "chunk_index": 2,
+    "text": "not stated in uploaded PDFs.\nCode (exact test\nset; MOI unverified)\nDept. Webpage (p. 1); SB\n2023-IV §11(5)\n(p. 44)\nEntrance\nExam or\nGRE/GATE\nIf entrance competencies cannot be clearly\nverified from documents, applicants must\ntake a 90-minute written Entrance Exam\non campus at TU Darmstadt (no remote/off-site sittings). Cannot be repeated in the same cycle. Valid GRE or\nGATE scores meeting specified thresholds\nmay grant an exemption.\nUnverified\n(GRE/GATE\nthresholds not\nin uploaded\nPDFs)\nSB 2023-IV\n§17a(4)c–(5)\n(p. 45); Central Webpage\n(pp. 1, 3)\nConditional\nAdmission\nMissing competencies up to 30 CP may be\ngranted via remedial coursework (Auflagen),\nwhich must be completed within the first\n2 semesters. Strict rule: Only 2 attempts\nper condition (no 2nd repeat §31 APB and no",
+    "char_count": 783
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p2_c3",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 2,
+    "chunk_index": 3,
+    "text": "which must be completed within the first\n2 semesters. Strict rule: Only 2 attempts\nper condition (no 2nd repeat §31 APB and no\noral supplementary exam §32 APB).\nInformational\n(committee\ndecision)\nSB 2023-IV\n§17a(8) (p. 46);\nDept. Webpage (p. 4)\nOne-\nProgramme\nRule\nApplicants may apply to only ONE of the following per admission period: M.Sc. AI & ML,\nM.Sc. Computer Science, or M.Sc. IT Security.\nCode (boolean\ncheck)\nCentral Webpage (pp. 3–4)\nReference Core Courses for the 60 ECTS Eligibility Check — 19 Courses / 105 ECTS Pool (Eligibility_check.pdf,\nupdated 17.12.2025, pp. 2–7):\n• 10 ECTS Courses (2): Functional & Object-oriented Programming Concepts (10); Algorithms\n& Data Structures (10).\n2",
+    "char_count": 700
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p3_c0",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 3,
+    "chunk_index": 0,
+    "text": "• 5 ECTS — Theoretical CS (3): Automata, Formal Languages & Decidability (5); Propositional\n& Predicate Logic (5); Modeling, Specification & Semantics (5).\n• 5 ECTS — Practical CS & Systems (9): Parallel Programming (5); Operating Systems (5); Introduction to Compiler Construction (5); Formal Methods in Software Design (5); Computer\nNetworks & Distributed Systems (5); Computer Security (5); Software Engineering (5); Visual\nComputing (5); Scientific Computing (5).\n• 5 ECTS — Computer Engineering & AI/ML (5): Digital Design (5); Computer Organisation\n(5); Introduction to Artificial Intelligence (5); Probabilistic Methods in Computer Science (5);\nInformation Management (5).\n2. Application Windows, Hard Cut-Offs & Entrance Exam Timeline\nTarget Intake Application Window\n(Ausschlussfrist)",
+    "char_count": 793
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p3_c1",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 3,
+    "chunk_index": 1,
+    "text": "Information Management (5).\n2. Application Windows, Hard Cut-Offs & Entrance Exam Timeline\nTarget Intake Application Window\n(Ausschlussfrist)\nOn-Campus Written Entrance Exam (if required)\nWinter Semester\n(recommended)\nJune 1 – July 15 (hard cutoff; late apps excluded)\nUsually first week of September (on campus,\nDarmstadt)\nSummer\nSemester (possible)\nDecember 1 – January\n15 (hard cut-off; late apps\nexcluded)\nUsually first week of March (on campus,\nDarmstadt)\nSources: Dept. Webpage (p. 1); SB 2023-IV PO §17a(1) (p. 44) & Fristensatzung 1.1.1–1.1.2 (pp. 95–96); Central\nWebpage (p. 1).\n3. Degree Structure (120 CP) & Key Enrolled-Student Exam Rules\n• Programme Structure (SB 2023-IV §2(1), App. I pp. 44, 48–49; Dept. Webpage p. 3): 4\nsemesters, 120 CP total:",
+    "char_count": 761
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p3_c2",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 3,
+    "chunk_index": 2,
+    "text": "• Programme Structure (SB 2023-IV §2(1), App. I pp. 44, 48–49; Dept. Webpage p. 3): 4\nsemesters, 120 CP total:\n– A.1 Subject Examinations (60–72 CP): Foundations of AI (18–30 CP), AI Models & Methods (18–30 CP), AI Systems (12–24 CP), and AI Domains & Applications (12–24 CP).\n– A.2 Seminars, Labs & Practical Labs in Teaching (12–24 CP): Min. 1 Seminar (3–18 CP),\nmin. 1 Lab/Project Lab (6–21 CP), optional max. 1 Teaching Lab (0–5 CP) and Research\nPaper (0–9 CP).\n– B. Studium Generale (6–18 CP): Courses from outside the Department of Computer\nScience.\n– Master’s Thesis (30 CP): 900 hours workload, 26 weeks processing time (§23(5), p. 46).\n• Course vs. Exam Registration in TUCaN (Course Catalogue, pp. 2–3): Catalogue publishes",
+    "char_count": 733
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p3_c3",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 3,
+    "chunk_index": 3,
+    "text": "• Course vs. Exam Registration in TUCaN (Course Catalogue, pp. 2–3): Catalogue publishes\n1st working day of March (Summer) and September (Winter). Register for the module, then\nthe course, and separately for the examination (enrolling in a course does not register\nyou for the exam!).\n• 20 CP Progress Rule & TUCaN Blocker (Merkblatt Mindestleistungen, §3a(6) APB, pp. 1–2):\nFewer than 20 CP by end of Semester 2 triggers an obligatory advisory interview (extended for part-time study). Skipping it triggers a TUCaN blocker and automatic deregistration from all exams; after attending, actively submit the Reactivation of Examination Registrations form.\n3",
+    "char_count": 655
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p4_c0",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 4,
+    "chunk_index": 0,
+    "text": "• Oral Supplementary Exam — mEP (Anmeldung mEP & PO Change FAQ, §32 APB): Permitted once per degree programme after failing the 2nd retake of a proctored written exam\n(cannot be used for conditional admission modules §17a(8), empty sheets, non-attendance,\nor deception). Changing PO does not grant a second mEP.\n• Credit Recognition & Grade Conversion (Anerkennung, FB 20): Prior courses may be recognized as Praktikum, Seminar, or Lecture. Foreign grades are converted via the Bavarian\nformula (or left blank for FB 20 to calculate).\n• Plagiarism & Thesis Repeat Limit (Erklärung zur Abschlussarbeit, APB §22(7), §23(7), §38(2)):",
+    "char_count": 630
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p4_c1",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 4,
+    "chunk_index": 1,
+    "text": "formula (or left blank for FB 20 to calculate).\n• Plagiarism & Thesis Repeat Limit (Erklärung zur Abschlussarbeit, APB §22(7), §23(7), §38(2)):\nSigned originality declaration required; printed and electronic copies must match. Plagiarism is graded 5.0 (fail) and consumes an attempt. Master’s thesis may be repeated only\nonce. External theses require Examination Office approval.\n• Contacts: Subject-specific admission queries: application@informatik.tu-darmstadt.de.\nExamination Office: Studienbüro Informatik, Hochschulstraße 10, 64289 Darmstadt (studienbuero@dekanat.informatik.tudarmstadt.de).\n4. Remaining Missing Details & Critical Corpus Hygiene\n• Only 2 Missing Links Left for Indian B.Tech Pre-Checks:\n1. Exact GRE / GATE minimum score thresholds for Entrance Exam exemption (linked",
+    "char_count": 791
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p4_c2",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 4,
+    "chunk_index": 2,
+    "text": "• Only 2 Missing Links Left for Indian B.Tech Pre-Checks:\n1. Exact GRE / GATE minimum score thresholds for Entrance Exam exemption (linked\nEntrance Exam page on the Dept. Webpage, p. 1).\n2. APS Certificate timing & English MOI policy (linked International admission information\npage on the Dept. Webpage, p. 1).\n• CRITICAL RAG Corpus Warning (SB_2023_IV.pdf): DO NOT index the full 226-page SB_2023_IV.pdf!\nIt bundles 18+ unrelated degrees — including M.Sc. Mechanics (p. 83), which allows English\nB2 / IELTS 6.5 / MOI, directly contradicting M.Sc. AI & ML’s C1 / IELTS 7.0 rule. Before indexing\ninto Qdrant, extract only pages 42–54 (M.Sc. AI & ML PO) and pages 94–97 (Fristensatzung).\n• Superseded / Duplicate Files to Delete from data/:",
+    "char_count": 739
+  },
+  {
+    "chunk_id": "tu_darmstadt_aiml_guide.pdf_p4_c3",
+    "source": "tu_darmstadt_aiml_guide.pdf",
+    "page": 4,
+    "chunk_index": 3,
+    "text": "into Qdrant, extract only pages 42–54 (M.Sc. AI & ML PO) and pages 94–97 (Fristensatzung).\n• Superseded / Duplicate Files to Delete from data/:\n– Keep Eligibility_check.pdf (Dec 17, 2025, 7 pp. with exact ECTS weights) and delete\nboth copies of the older 10-page Checklist_Eligibility_AIM_TUDarmstadt.pdf.\n– Delete duplicate copies of SB_2023_IV (1).pdf, SB_2023_IV (2).pdf, and Course Catalogue\n-- TU Darmstadt_2.pdf.\n4",
+    "char_count": 420
+  }
+]

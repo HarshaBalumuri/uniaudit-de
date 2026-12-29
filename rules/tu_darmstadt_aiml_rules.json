@@ -1,0 +1,141 @@
+{
+  "programme_id": "tu_darmstadt_msc_aiml",
+  "programme_name": "M.Sc. Artificial Intelligence and Machine Learning (TU Darmstadt, PO 2023)",
+  "source_pdf": "SB_2023_IV.pdf (extract ONLY pp. 42-54 for AI&ML PO and pp. 94-97 for Fristensatzung)",
+  "companion_pdfs": [
+    "Artificial Intelligence and Machine Learning M.Sc. – Computer Science – TU Darmstadt.pdf",
+    "Artificial Intelligence and Machine Learning – TU Darmstadt.pdf",
+    "Eligibility_check.pdf",
+    "ordnung_des_studiengangs_m_sc_artificial_intelligence_and_machine_learning_po_2023_14045082.en.pdf"
+  ],
+  "source_url": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+  "document_date": "2023-06-01",
+  "erratum_ref": "Corrected version per Erratum Satzungsbeilage 2025-VI (SB_2023_IV.pdf p. 1)",
+  "webpage_retrieved_date": "2026-12-28",
+  "amendment_checked": true,
+  "disclaimer": "Informational pre-check only — NOT an admission decision. Legally binding text is the German PO in Satzungsbeilage 2023-IV (pp. 42-54, effective 01.06.2023); the English translation and Self-Assessment Checklist (Eligibility_check.pdf, p. 1) are for orientation only.",
+  "criteria": [
+    {
+      "criterion_id": "degree_and_credits",
+      "label": "Bachelor's Degree (>= 180 CP) Comparable to TU Darmstadt B.Sc. Informatik",
+      "category": "degree",
+      "operator": "manual",
+      "threshold": 180,
+      "unit": "CP_ECTS",
+      "conversion_required": true,
+      "subjective_or_committee": true,
+      "source_page": 45,
+      "section_ref": "SB 2023-IV PO §17a(2) (p. 45); Dept. Webpage (p. 1, 4)",
+      "verbatim_excerpt": "Zugangsvoraussetzung zum Masterstudiengang Artificial Intelligence and Machine Learning (M.Sc.) ist ein Bachelorabschluss im Referenzstudiengang der TU Darmstadt oder ein Studienabschluss in einem Studiengang, der Kompetenzen im Umfang von mindestens 180 CP vermittelt, von denen mindestens 60 CP im Wesentlichen äquivalent zu den im Referenzstudiengang vermittelten Eingangskompetenzen sind (vergleichbarer Studiengang).",
+      "notes": "Foreign degree equivalence and Indian-credit-to-ECTS conversion are not auto-mapped -> always UNVERIFIED. Eligibility_check.pdf (p. 1) explicitly instructs applicants NOT to convert credits/units to ECTS themselves."
+    },
+    {
+      "criterion_id": "core_cs_overlap_60_ects",
+      "label": "At Least 60 ECTS Overlap Across 19 B.Sc. Informatik Core Courses (105 ECTS Total Pool)",
+      "category": "subject_credits",
+      "operator": ">=",
+      "threshold": 60,
+      "unit": "ECTS",
+      "conversion_required": true,
+      "subjective_or_committee": true,
+      "source_page": 1,
+      "section_ref": "Eligibility_check.pdf (pp. 1-7, updated 17.12.2025); SB 2023-IV PO §17a(2) & Anhang II (pp. 45, 50-51)",
+      "verbatim_excerpt": "The study regulations require prior academic coursework amounting to at least 60 ECTS credits in areas that are not significantly different from the compulsory core courses of the B.Sc. Informatik at TU Darmstadt (reference study program).",
+      "notes": "19 core courses: 2 x 10 ECTS (FOP, AlgoDat) + 17 x 5 ECTS = 105 ECTS pool. Missing <= 30 CP may allow conditional admission (§17a(8), p. 46; must be completed within the first 2 semesters, max 2 attempts per condition)."
+    },
+    {
+      "criterion_id": "gpa_cutoff",
+      "label": "Minimum GPA / Numerical Restriction (NC)",
+      "category": "gpa",
+      "operator": "==",
+      "threshold": false,
+      "unit": "nc_restriction",
+      "conversion_required": false,
+      "subjective_or_committee": false,
+      "source_page": 3,
+      "section_ref": "Central Programme Webpage -> Admission procedure (p. 3)",
+      "verbatim_excerpt": "Provided that the admission requirements (content-related evaluation and formal prerequisites) are met, there are no numerical admission restrictions.",
+      "notes": "No NC/GPA cutoff stated in the uploaded documents."
+    },
+    {
+      "criterion_id": "english_proficiency_c1",
+      "label": "English Proficiency (C1: IELTS >= 7.0, TOEFL iBT >= 95 / Paper >= 550 / CBT >= 213, UNIcert III, CEFR C1)",
+      "category": "language",
+      "operator": "in_set",
+      "threshold": [
+        "IELTS_7.0_OR_HIGHER",
+        "TOEFL_IBT_95_OR_HIGHER",
+        "TOEFL_PAPER_550_OR_HIGHER",
+        "TOEFL_CBT_213_OR_HIGHER",
+        "UNICERT_III",
+        "CEFR_C1_OR_EQUIVALENT"
+      ],
+      "unit": "certificate",
+      "conversion_required": false,
+      "subjective_or_committee": false,
+      "source_page": 1,
+      "section_ref": "Dept. Webpage -> Overview (p. 1); SB 2023-IV PO §11(5) (p. 44)",
+      "verbatim_excerpt": "Language requirement: Applicants must provide proof of their English skills: UNIcert level III, TOEFL test (Paper 550, CBT 213, iBT 95), IELTS 7.0, CEFR C1 or equivalent.",
+      "notes": "MOI policy is NOT stated in uploaded PDFs. WARNING: Do NOT confuse with M.Sc. Mechanics B2/IELTS 6.5/MOI rule on SB 2023-IV p. 83!"
+    },
+    {
+      "criterion_id": "entrance_exam_or_gre_gate",
+      "label": "On-Campus 90-Min Written Entrance Exam OR GRE/GATE Exemption",
+      "category": "standardized_test",
+      "operator": "manual",
+      "threshold": null,
+      "unit": "exam_or_exemption",
+      "conversion_required": false,
+      "subjective_or_committee": true,
+      "source_page": 45,
+      "section_ref": "SB 2023-IV PO §17a(4)c-(5) (p. 45); Central Webpage (pp. 1, 3); Dept. Webpage (p. 4)",
+      "verbatim_excerpt": "If the required entrance competencies for this programme cannot be verified based on the submitted application documents, applicants will be required to take a 90-minute written Entrance Exam held on campus at TU Darmstadt (no remote or off-site sittings possible)... Submission of valid GRE or GATE scores meeting the specified thresholds may qualify applicants for exemption from the Entrance Exam.",
+      "notes": "Stays UNVERIFIED until exact GRE/GATE exemption thresholds are added."
+    },
+    {
+      "criterion_id": "single_cs_application_rule",
+      "label": "Only ONE Application Among M.Sc. AI/ML, M.Sc. CS, or M.Sc. IT Security per Period",
+      "category": "application_rule",
+      "operator": "==",
+      "threshold": true,
+      "unit": "single_choice_boolean",
+      "conversion_required": false,
+      "subjective_or_committee": false,
+      "source_page": 3,
+      "section_ref": "Central Programme Webpage -> Application (pp. 3-4)",
+      "verbatim_excerpt": "for the degree programmes listed below, only one programme may be applied for per admission period: M.Sc. Artificial Intelligence and Machine Learning, M.Sc. Computer Science, M.Sc. IT Security",
+      "notes": "Hard procedural rule for applicants targeting multiple TU Darmstadt CS Master's tracks."
+    },
+    {
+      "criterion_id": "application_deadline_cutoff",
+      "label": "Application Windows & Hard Cut-Offs (Winter: 01.06.-15.07. | Summer: 01.12.-15.01.)",
+      "category": "deadline",
+      "operator": "manual",
+      "threshold": {
+        "winter_window": "06-01 to 07-15",
+        "summer_window": "12-01 to 01-15"
+      },
+      "unit": "MM-DD",
+      "conversion_required": false,
+      "subjective_or_committee": false,
+      "source_page": 1,
+      "section_ref": "Dept. Webpage (p. 1); SB 2023-IV PO §17a(1) (p. 44) & Fristensatzung 1.1.1-1.1.2 (pp. 95-96)",
+      "verbatim_excerpt": "Application: Summer term: 01.12.-15.01. | Winter term: 01.06.-15.07... Sofern für einen Studiengang eine Ausschlussfrist bestimmt ist, so ist der 15.07. eines Jahres für eine Bewerbung zu einem Wintersemester und der 15.01. eines Jahres für eine Bewerbung zu einem Sommersemester das Bewerbungsfristende.",
+      "notes": "Ausschlussfrist (strict cut-off). Winter semester start recommended."
+    },
+    {
+      "criterion_id": "aps_certificate",
+      "label": "APS Certificate (India/China/Vietnam)",
+      "category": "document",
+      "operator": "manual",
+      "threshold": null,
+      "unit": "boolean",
+      "conversion_required": false,
+      "subjective_or_committee": false,
+      "source_page": null,
+      "section_ref": "Not stated in uploaded PDFs (check linked International Admission Information page)",
+      "verbatim_excerpt": "",
+      "notes": "Uploaded PDFs are silent on APS -> stays UNVERIFIED."
+    }
+  ]
+}
