@@ -1,4 +1,5 @@
 # UniAudit DE — German University Admission Pre-Check & Bilingual Regulation RAG (DE / EN)
+[![CI](https://github.com/HarshaBalumuri/uniaudit-de/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshaBalumuri/uniaudit-de/actions/workflows/ci.yml)
 
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20DB-DC244C) ![Faithfulness 1.0000](https://img.shields.io/badge/RAGAS%20Faithfulness-1.0000-2ea44f) ![Citation Validity 100%](https://img.shields.io/badge/Citation%20Validity-100%25%20%2856%2F56%29-2ea44f) ![Refusal Accuracy 100%](https://img.shields.io/badge/Trap%20Refusal-100%25%20%286%2F6%29-2ea44f)
 
