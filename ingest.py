@@ -1,337 +1,289 @@
 """
-Step 1: PDF Text Extraction & Chunking for German-English Technical RAG.
+Step 1 (v1.1): Table-Aware PDF Extraction & Overlapping Chunk Builder.
 
-This script:
-1. Extracts text page-by-page from one or more PDFs using `pypdf`.
-2. Preserves 1-based page numbers and source filenames for later citations.
-3. Cleans common PDF extraction artifacts (like hyphenated line breaks).
-4. Splits each page into overlapping chunks while trying to keep paragraphs
-   and sentences intact.
-5. Saves the chunks to a UTF-8 JSON file (preserving German umlauts: ä, ö, ü, ß).
+Upgrades naive fixed-character splitting so multi-row admission tables
+(such as RWTH Aachen's p. 2 admission table in `uni_de_09`) stay intact:
+1. Preserves line breaks and detects section headings + table headers.
+2. Never splits mid-line or mid-table-row.
+3. Allows table blocks to stay together up to `table_max_chars` (default 1400).
+4. If a table still exceeds `table_max_chars`, splits cleanly at row boundaries
+   and automatically prepends the active section heading + table header to
+   every continuation chunk so column context is never lost.
 
 Usage:
-    python ingest.py path/to/document.pdf
-    python ingest.py path/to/pdf_folder --chunk-size 800 --overlap 150
+    python ingest.py data_uni/ --output chunks_uni.json
 """
 
 from __future__ import annotations
 
 import argparse
-from dataclasses import asdict, dataclass
 import json
 from pathlib import Path
 import re
 import sys
+from typing import Any
+
+# Ensure German umlauts (ä, ö, ü, ß, §) print cleanly in Windows PowerShell
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 try:
     from pypdf import PdfReader
-except ImportError:
+except ImportError as exc:
     print(
-        "Error: 'pypdf' is not installed. Run: pip install pypdf",
+        f"Error: 'pypdf' is not installed ({exc}). Run: pip install pypdf",
         file=sys.stderr,
     )
     sys.exit(1)
 
 
-# ---------------------------------------------------------------------------
-# 1. Data Structure
-# ---------------------------------------------------------------------------
+_SECTION_HEADING_RE = re.compile(
+    r"^(?:\d+(?:\.\d+)*\.?\s+[A-ZÄÖÜ].{2,90}|(?:Section|Appendix|Anhang)\s+\S.{0,80})$"
+)
+_TABLE_HEADER_KEYWORDS = (
+    "criterion",
+    "official requirement",
+    "check mode",
+    "source ref",
+    "target intake",
+    "application window",
+    "office / role",
+    "programme",
+    "pipeline stage",
+    "metric",
+)
 
 
-@dataclass
-class DocumentChunk:
-    """Represents one searchable chunk of text with citation metadata."""
-
-    chunk_id: str  # Deterministic ID, e.g. "manual.pdf_p3_c0"
-    source: str  # Original PDF filename (for citations)
-    page: int  # 1-based page number (matches what readers see)
-    chunk_index: int  # 0-based chunk index on that page
-    text: str  # Cleaned chunk text
-    char_count: int  # Helpful for inspecting chunk size distribution
-
-
-# ---------------------------------------------------------------------------
-# 2. Text Cleaning
-# ---------------------------------------------------------------------------
-
-
-def clean_pdf_text(raw_text: str) -> str:
-    """
-    Normalize noisy PDF text while keeping paragraph breaks intact.
-
-    Technical PDFs (especially German and English manuals) often contain:
-    - Words hyphenated across line breaks (e.g., "Steuerungs-\nsystem").
-    - Windows (\r\n) or stray carriage returns.
-    - Excessive spaces or blank lines.
-    """
+def clean_page_text(raw_text: str) -> str:
+    """Normalize whitespace while preserving line breaks needed for table detection."""
     if not raw_text:
         return ""
-
-    # Standardize all line endings to '\n'
     text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
-
-    # Rejoin words split across lines with a hyphen when followed by a lowercase
-    # letter (e.g., "Anwen-\ndung" -> "Anwendung", "configu-\nration" -> "configuration").
-    # Keeping the lowercase check avoids accidentally breaking intentional German
-    # hyphenated compounds like "TCP-\nVerbindung" or "E-\nMail".
-    text = re.sub(r"-\n([a-zäöüß])", r"\1", text)
-
-    # Collapse multiple spaces or tabs within a line into a single space
-    text = re.sub(r"[ \t]+", " ", text)
-
-    # Trim whitespace around newlines
-    text = re.sub(r" *\n *", "\n", text)
-
-    # Collapse 3 or more consecutive newlines into a standard paragraph break
-    text = re.sub(r"\n{3,}", "\n\n", text)
-
-    return text.strip()
+    # Collapse excessive spaces inside lines without erasing newlines
+    lines = [re.sub(r"[ \t]+", " ", line).strip() for line in text.split("\n")]
+    # Collapse runs of >2 blank lines
+    cleaned: list[str] = []
+    blank_run = 0
+    for line in lines:
+        if not line:
+            blank_run += 1
+            if blank_run <= 1:
+                cleaned.append("")
+        else:
+            blank_run = 0
+            cleaned.append(line)
+    return "\n".join(cleaned).strip()
 
 
-# ---------------------------------------------------------------------------
-# 3. Recursive Text Splitting with Overlap
-# ---------------------------------------------------------------------------
+def _header_keyword_hits(line: str) -> int:
+    lowered = line.lower()
+    return sum(1 for kw in _TABLE_HEADER_KEYWORDS if kw in lowered)
 
 
-def _get_overlap_tail(text: str, overlap: int) -> str:
-    """
-    Return up to `overlap` trailing characters from `text`, snapping forward
-    to a word boundary so the next chunk doesn't begin in the middle of a word.
-    """
-    if overlap <= 0 or not text:
-        return ""
-    if len(text) <= overlap:
-        return text
-
-    tail = text[-overlap:]
-    first_space = tail.find(" ")
-    if first_space != -1 and first_space < len(tail) - 1:
-        return tail[first_space + 1 :]
-    return tail
+def is_table_header_line(line: str) -> bool:
+    """Detect common table header lines in university guides and technical specs."""
+    if _header_keyword_hits(line) >= 2:
+        return True
+    if "|" in line and line.count("|") >= 2:
+        return True
+    return False
 
 
-def _split_keeping_separator(text: str, separator: str) -> list[str]:
-    """
-    Split `text` by `separator` while keeping the separator attached to the
-    end of each piece so we don't lose sentence punctuation or newlines.
-    """
-    raw_parts = text.split(separator)
-    pieces: list[str] = []
-    for idx, part in enumerate(raw_parts):
-        # Re-attach the separator to every part except the final one
-        piece = part + separator if idx < len(raw_parts) - 1 else part
-        if piece:
-            pieces.append(piece)
-    return pieces
+def is_table_like_line(line: str) -> bool:
+    """Heuristic check for pipe-delimited, multi-column, or structured spec rows."""
+    if not line:
+        return False
+    if "|" in line and line.count("|") >= 2:
+        return True
+    if _header_keyword_hits(line) >= 2:
+        return True
+    # Structured criterion/spec rows often contain numbers, >=, %, CP, ECTS, or p. X
+    if re.search(r"(?:>=|<=|≥|≤|\bCP\b|\bECTS\b|\bp\.\s*\d+|\b§\s*\d+)", line):
+        return True
+    return False
 
 
-def split_text_recursively(
-    text: str,
+def chunk_page_table_aware(
+    page_text: str,
     chunk_size: int = 800,
-    chunk_overlap: int = 150,
-    separators: tuple[str, ...] = ("\n\n", "\n", ". ", "? ", "! ", " ", ""),
-) -> list[str]:
+    overlap: int = 150,
+    table_max_chars: int = 1400,
+) -> list[dict[str, Any]]:
     """
-    Split `text` into chunks up to `chunk_size` characters with `chunk_overlap`.
-
-    Strategy:
-    - Try splitting on larger natural boundaries first (paragraphs -> lines ->
-      sentences -> spaces -> raw characters).
-    - Pack smaller pieces together until adding the next piece would exceed
-      `chunk_size`.
-    - Carry over a small overlapping tail from the previous chunk so facts
-      near a chunk boundary are not lost during retrieval.
+    Split one page into clean, overlapping chunks while keeping table rows
+    intact and re-attaching section + table headers to continuation chunks.
     """
-    if chunk_size <= 0:
-        raise ValueError("chunk_size must be a positive integer.")
-    if chunk_overlap < 0 or chunk_overlap >= chunk_size:
-        raise ValueError("chunk_overlap must be >= 0 and < chunk_size.")
-
-    cleaned = text.strip()
+    cleaned = clean_page_text(page_text)
     if not cleaned:
         return []
-    if len(cleaned) <= chunk_size:
-        return [cleaned]
 
-    # Pick the coarsest separator that actually appears in this text
-    chosen_sep = ""
-    remaining_seps: tuple[str, ...] = ()
-    for idx, sep in enumerate(separators):
-        if sep == "" or sep in cleaned:
-            chosen_sep = sep
-            remaining_seps = separators[idx + 1 :]
-            break
+    lines = cleaned.split("\n")
+    chunks: list[dict[str, Any]] = []
 
-    # Fallback: no natural separator found -> fixed character sliding window
-    if chosen_sep == "":
-        step = chunk_size - chunk_overlap
-        return [
-            cleaned[start : start + chunk_size].strip()
-            for start in range(0, len(cleaned), step)
-            if cleaned[start : start + chunk_size].strip()
-        ]
-
-    # Split into pieces; recursively refine any piece that is still too long
-    initial_pieces = _split_keeping_separator(cleaned, chosen_sep)
-    normalized_pieces: list[str] = []
-    for piece in initial_pieces:
-        if len(piece) <= chunk_size:
-            normalized_pieces.append(piece)
-        else:
-            # Piece is still bigger than chunk_size -> break it down further
-            sub_chunks = split_text_recursively(
-                piece,
-                chunk_size=chunk_size,
-                chunk_overlap=chunk_overlap,
-                separators=remaining_seps or ("",),
-            )
-            normalized_pieces.extend(sub_chunks)
-
-    # Greedily merge pieces into chunks while preserving overlap
-    chunks: list[str] = []
-    current_pieces: list[str] = []
+    current_lines: list[str] = []
     current_len = 0
+    in_table = False
+    active_section: str | None = None
+    active_table_header: str | None = None
 
-    for piece in normalized_pieces:
-        piece_len = len(piece)
+    def flush_chunk(table_flag: bool) -> None:
+        nonlocal current_lines, current_len
+        text = "\n".join(current_lines).strip()
+        if text:
+            chunks.append({"text": text, "has_table": table_flag})
+        current_lines = []
+        current_len = 0
 
-        if current_pieces and (current_len + piece_len > chunk_size):
-            # Finalize the current chunk
-            finished_chunk = "".join(current_pieces).strip()
-            if finished_chunk:
-                chunks.append(finished_chunk)
+    for line in lines:
+        if _SECTION_HEADING_RE.match(line):
+            # Flush before starting a brand-new section if current chunk is substantial
+            if current_len >= chunk_size // 2:
+                flush_chunk(in_table)
+            active_section = line
+            active_table_header = None
+            in_table = False
 
-            # Build overlap for the next chunk from the end of current_pieces
-            overlap_pieces: list[str] = []
-            overlap_len = 0
-            max_allowed_overlap = min(chunk_overlap, chunk_size - piece_len)
+        if is_table_header_line(line):
+            if not in_table:
+                if current_len >= chunk_size // 2:
+                    flush_chunk(False)
+                in_table = True
+                active_table_header = line
+            elif _header_keyword_hits(line) >= 2:
+                # Only update header inside an active table if a genuine new header appears
+                active_table_header = line
+        elif not line:
+            # Blank line may end a table block
+            pass
+        elif in_table and not is_table_like_line(line) and len(line) > 120:
+            # Long narrative prose paragraph ends table mode
+            in_table = False
+            active_table_header = None
 
-            for prev_piece in reversed(current_pieces):
-                if overlap_len + len(prev_piece) <= max_allowed_overlap:
-                    overlap_pieces.insert(0, prev_piece)
-                    overlap_len += len(prev_piece)
-                else:
-                    break
+        limit = table_max_chars if in_table else chunk_size
+        line_len = len(line) + 1
 
-            # If even one previous piece didn't fit in the overlap budget,
-            # take a word-aligned character tail from the finished chunk.
-            if not overlap_pieces and max_allowed_overlap > 20 and finished_chunk:
-                tail = _get_overlap_tail(finished_chunk, max_allowed_overlap - 1)
-                if tail:
-                    overlap_pieces = [tail + " "]
-                    overlap_len = len(tail) + 1
+        if current_lines and (current_len + line_len > limit):
+            # Save tail lines for prose overlap; for tables, re-attach header instead
+            prev_lines = list(current_lines)
+            flush_chunk(in_table)
 
-            current_pieces = overlap_pieces
-            current_len = overlap_len
+            if in_table:
+                prefix: list[str] = []
+                if active_section:
+                    prefix.append(active_section)
+                if active_table_header:
+                    prefix.append(active_table_header)
+                # Also carry the last 1 row for boundary context
+                if prev_lines and prev_lines[-1] not in prefix:
+                    prefix.append(prev_lines[-1])
+                current_lines = prefix
+                current_len = sum(len(x) + 1 for x in current_lines)
+            else:
+                # Build prose overlap from trailing lines
+                ov_lines: list[str] = []
+                ov_len = 0
+                for prev in reversed(prev_lines):
+                    if ov_len + len(prev) + 1 > overlap and ov_lines:
+                        break
+                    ov_lines.insert(0, prev)
+                    ov_len += len(prev) + 1
+                if active_section and (not ov_lines or ov_lines[0] != active_section):
+                    ov_lines.insert(0, active_section)
+                    ov_len += len(active_section) + 1
+                current_lines = ov_lines
+                current_len = ov_len
 
-        current_pieces.append(piece)
-        current_len += piece_len
+        current_lines.append(line)
+        current_len += line_len
 
-    # Flush the final chunk
-    if current_pieces:
-        final_chunk = "".join(current_pieces).strip()
-        if final_chunk:
-            chunks.append(final_chunk)
+    if current_lines:
+        flush_chunk(in_table)
 
     return chunks
 
 
-# ---------------------------------------------------------------------------
-# 4. PDF Extraction Pipeline
-# ---------------------------------------------------------------------------
-
-
-def extract_and_chunk_pdf(
+def ingest_pdf(
     pdf_path: Path,
     chunk_size: int = 800,
-    chunk_overlap: int = 150,
-) -> tuple[list[DocumentChunk], dict[str, int]]:
-    """
-    Extract text from every page of `pdf_path` and split each page into chunks.
+    overlap: int = 150,
+    table_max_chars: int = 1400,
+) -> list[dict[str, Any]]:
+    """Extract and table-aware chunk every page of one PDF."""
+    reader = PdfReader(str(pdf_path))
+    source_name = pdf_path.name
+    all_chunks: list[dict[str, Any]] = []
 
-    Note: We chunk *within* each page rather than merging all pages together.
-    That keeps page-number citations 100% accurate!
-    """
-    chunks: list[DocumentChunk] = []
-    stats = {"total_pages": 0, "empty_pages": 0, "total_chunks": 0}
-
-    try:
-        reader = PdfReader(str(pdf_path))
-    except Exception as exc:
-        raise RuntimeError(f"Failed to read PDF '{pdf_path}': {exc}") from exc
-
-    stats["total_pages"] = len(reader.pages)
-
-    # Start at 1 so page numbers match PDF viewers and human citations
     for page_num, page in enumerate(reader.pages, start=1):
-        try:
-            raw_text = page.extract_text() or ""
-        except Exception as exc:
-            print(
-                f"  [Warning] Could not extract page {page_num} of "
-                f"'{pdf_path.name}': {exc}",
-                file=sys.stderr,
-            )
-            stats["empty_pages"] += 1
-            continue
-
-        cleaned_text = clean_pdf_text(raw_text)
-        if not cleaned_text:
-            # Common for cover pages, blank pages, or scanned images without OCR
-            stats["empty_pages"] += 1
-            continue
-
-        page_chunks = split_text_recursively(
-            cleaned_text,
+        raw_text = page.extract_text() or ""
+        page_chunks = chunk_page_table_aware(
+            raw_text,
             chunk_size=chunk_size,
-            chunk_overlap=chunk_overlap,
+            overlap=overlap,
+            table_max_chars=table_max_chars,
         )
-
-        for chunk_idx, chunk_text in enumerate(page_chunks):
-            chunks.append(
-                DocumentChunk(
-                    chunk_id=f"{pdf_path.name}_p{page_num}_c{chunk_idx}",
-                    source=pdf_path.name,
-                    page=page_num,
-                    chunk_index=chunk_idx,
-                    text=chunk_text,
-                    char_count=len(chunk_text),
-                )
+        for idx, item in enumerate(page_chunks):
+            text = item["text"]
+            all_chunks.append(
+                {
+                    "chunk_id": f"{source_name}_p{page_num}_c{idx}",
+                    "source": source_name,
+                    "page": page_num,
+                    "chunk_index": idx,
+                    "text": text,
+                    "char_count": len(text),
+                    "has_table": bool(item["has_table"]),
+                }
             )
-
-    stats["total_chunks"] = len(chunks)
-    return chunks, stats
+    return all_chunks
 
 
-def collect_pdf_files(input_path: Path) -> list[Path]:
-    """Return a sorted list of PDF paths from either a single file or a folder."""
-    if not input_path.exists():
-        raise FileNotFoundError(f"Path not found: '{input_path}'")
+def ingest_directory(
+    input_dir: Path,
+    output_path: Path,
+    chunk_size: int = 800,
+    overlap: int = 150,
+    table_max_chars: int = 1400,
+) -> list[dict[str, Any]]:
+    """Ingest all PDFs in `input_dir` and save chunks JSON to `output_path`."""
+    if not input_dir.exists() or not input_dir.is_dir():
+        raise FileNotFoundError(f"Input directory not found: '{input_dir.resolve()}'")
 
-    if input_path.is_file():
-        if input_path.suffix.lower() != ".pdf":
-            raise ValueError(f"Expected a .pdf file, got: '{input_path.name}'")
-        return [input_path]
-
-    pdf_files = sorted(input_path.glob("*.pdf"))
+    pdf_files = sorted(input_dir.glob("*.pdf"))
     if not pdf_files:
-        raise FileNotFoundError(f"No .pdf files found in folder: '{input_path}'")
-    return pdf_files
+        raise FileNotFoundError(f"No PDF files found in '{input_dir.resolve()}'")
 
+    corpus: list[dict[str, Any]] = []
+    for pdf_path in pdf_files:
+        pdf_chunks = ingest_pdf(
+            pdf_path,
+            chunk_size=chunk_size,
+            overlap=overlap,
+            table_max_chars=table_max_chars,
+        )
+        table_count = sum(1 for c in pdf_chunks if c["has_table"])
+        print(
+            f"  [OK] {pdf_path.name}: {len(pdf_chunks)} chunks "
+            f"({table_count} table-aware)"
+        )
+        corpus.extend(pdf_chunks)
 
-# ---------------------------------------------------------------------------
-# 5. CLI Entry Point & Inspection Output
-# ---------------------------------------------------------------------------
+    output_path.write_text(
+        json.dumps(corpus, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    print(f"\nSaved {len(corpus)} total chunks -> {output_path.resolve()}")
+    return corpus
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Step 1: Extract PDF text with page numbers and split into chunks."
+        description="Step 1 (v1.1): Table-aware PDF extraction and chunking."
     )
     parser.add_argument(
-        "input_path",
+        "input_dir",
         type=Path,
-        help="Path to a single PDF file or a folder containing PDFs.",
+        help="Directory containing official PDF files (e.g., data_uni/).",
     )
     parser.add_argument(
         "--output",
@@ -339,79 +291,22 @@ def main() -> None:
         default=Path("chunks.json"),
         help="Output JSON file path (default: chunks.json).",
     )
-    parser.add_argument(
-        "--chunk-size",
-        type=int,
-        default=800,
-        help="Target max characters per chunk (default: 800).",
-    )
-    parser.add_argument(
-        "--overlap",
-        type=int,
-        default=150,
-        help="Character overlap between adjacent chunks (default: 150).",
-    )
-    parser.add_argument(
-        "--preview",
-        type=int,
-        default=3,
-        help="Number of sample chunks to print for visual inspection (default: 3).",
-    )
+    parser.add_argument("--chunk-size", type=int, default=800)
+    parser.add_argument("--overlap", type=int, default=150)
+    parser.add_argument("--table-max-chars", type=int, default=1400)
     args = parser.parse_args()
 
     try:
-        pdf_files = collect_pdf_files(args.input_path)
-    except (FileNotFoundError, ValueError) as exc:
+        ingest_directory(
+            input_dir=args.input_dir,
+            output_path=args.output,
+            chunk_size=args.chunk_size,
+            overlap=args.overlap,
+            table_max_chars=args.table_max_chars,
+        )
+    except Exception as exc:
         print(f"Error: {exc}", file=sys.stderr)
         sys.exit(1)
-
-    all_chunks: list[DocumentChunk] = []
-
-    print(f"Processing {len(pdf_files)} PDF file(s)...\n")
-    for pdf_path in pdf_files:
-        try:
-            file_chunks, stats = extract_and_chunk_pdf(
-                pdf_path,
-                chunk_size=args.chunk_size,
-                chunk_overlap=args.overlap,
-            )
-            all_chunks.extend(file_chunks)
-            print(
-                f"  - {pdf_path.name}: {stats['total_pages']} pages "
-                f"({stats['empty_pages']} empty/non-text) -> "
-                f"{stats['total_chunks']} chunks"
-            )
-        except RuntimeError as exc:
-            print(f"  [Error] {exc}", file=sys.stderr)
-
-    if not all_chunks:
-        print(
-            "\nNo text chunks were extracted. Check if your PDF is a scanned "
-            "image (which requires OCR) rather than selectable text.",
-            file=sys.stderr,
-        )
-        sys.exit(1)
-
-    # Save with UTF-8 and ensure_ascii=False so German characters (ä, ö, ü, ß)
-    # stay human-readable inside chunks.json.
-    args.output.write_text(
-        json.dumps([asdict(c) for c in all_chunks], indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
-
-    lengths = [c.char_count for c in all_chunks]
-    print("\n--- Summary ---")
-    print(f"Total chunks saved : {len(all_chunks)}")
-    print(f"Min / Avg / Max len: {min(lengths)} / {sum(lengths) // len(lengths)} / {max(lengths)} chars")
-    print(f"Output file        : {args.output.resolve()}")
-
-    print(f"\n--- Preview (first {min(args.preview, len(all_chunks))} chunks) ---")
-    for chunk in all_chunks[: args.preview]:
-        print(
-            f"\n[{chunk.chunk_id}] (Page {chunk.page}, {chunk.char_count} chars)\n"
-            f"{'-' * 60}\n"
-            f"{chunk.text}"
-        )
 
 
 if __name__ == "__main__":

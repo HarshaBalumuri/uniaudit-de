@@ -2,6 +2,11 @@
 UniAudit DE — FastAPI Backend for German University Admission Pre-Checks &
 Bilingual Regulation Q&A (DE / EN).
 
+v1.1 Hardening:
+- Environment-configured CORS allowlist (`CORS_ORIGINS`, no wildcard default).
+- Built-in sliding-window per-IP rate limiting (`RATE_LIMIT_PER_MIN`, default 60/min).
+- Strict Pydantic input validation without logging sensitive student fields.
+
 Endpoints:
 - GET  /health     : Live readiness, CUDA/CPU device, loaded chunks & rule sets
 - GET  /sources    : Indexed PDF metadata (for UI corpus panel & source filter)
@@ -9,16 +14,12 @@ Endpoints:
 - POST /precheck   : Deterministic Python admission pre-check (zero LLM math)
 - POST /ask        : Hybrid RAG Q&A with Qdrant metadata filter, multi-turn
                      follow-up query resolution, and live citation verification
-
-Run:
-    $env:CHUNKS_PATH="chunks_uni.json"; $env:EMBEDDINGS_PATH="embeddings_uni.npy"; $env:QDRANT_PATH="qdrant_uni_db"; $env:RULES_DIR="rules"
-    uvicorn api:app --host 127.0.0.1 --port 8000
 """
 
 from __future__ import annotations
 
 import asyncio
-from collections import Counter
+from collections import Counter, defaultdict, deque
 from contextlib import asynccontextmanager
 from dataclasses import dataclass, field
 import os
@@ -35,7 +36,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 try:
     from dotenv import load_dotenv
-    from fastapi import FastAPI, HTTPException
+    from fastapi import Depends, FastAPI, HTTPException, Request
     from fastapi.middleware.cors import CORSMiddleware
     from google import genai
     from pydantic import BaseModel, Field
@@ -76,10 +77,52 @@ except ImportError as exc:
 
 
 # ---------------------------------------------------------------------------
-# Constants & Self-Contained Citation / Refusal Checks
+# Security Config (CORS Allowlist + Per-IP Sliding-Window Rate Limiter)
 # ---------------------------------------------------------------------------
 
 load_dotenv()
+
+_raw_cors = os.getenv(
+    "CORS_ORIGINS",
+    "http://localhost:8501,http://127.0.0.1:8501",
+)
+CORS_ORIGINS: list[str] = [o.strip() for o in _raw_cors.split(",") if o.strip()]
+
+RATE_LIMIT_PER_MIN: int = int(os.getenv("RATE_LIMIT_PER_MIN", "60"))
+_RATE_WINDOW_SECONDS: float = 60.0
+_rate_buckets: dict[str, deque[float]] = defaultdict(deque)
+_rate_lock = threading.Lock()
+
+
+def reset_rate_limiter() -> None:
+    """Clear in-memory rate-limit buckets (used by unit tests)."""
+    with _rate_lock:
+        _rate_buckets.clear()
+
+
+def enforce_rate_limit(request: Request) -> None:
+    """Reject bursts exceeding `RATE_LIMIT_PER_MIN` requests per client IP."""
+    limit = RATE_LIMIT_PER_MIN
+    if limit <= 0:
+        return
+    client_ip = request.client.host if request.client else "unknown"
+    now = time.monotonic()
+    cutoff = now - _RATE_WINDOW_SECONDS
+    with _rate_lock:
+        bucket = _rate_buckets[client_ip]
+        while bucket and bucket[0] < cutoff:
+            bucket.popleft()
+        if len(bucket) >= limit:
+            raise HTTPException(
+                status_code=429,
+                detail=f"Rate limit exceeded ({limit} requests/minute). Please slow down.",
+            )
+        bucket.append(now)
+
+
+# ---------------------------------------------------------------------------
+# Constants & Self-Contained Citation / Refusal Checks
+# ---------------------------------------------------------------------------
 
 RetrievalMode = Literal["dense", "hybrid", "dense_rerank", "hybrid_rerank"]
 
@@ -219,8 +262,8 @@ async def lifespan(app: FastAPI):
 
     print(
         f"UniAudit DE API ready! {state.total_chunks} chunks | {len(state.sources_info)} PDFs | "
-        f"{len(state.programme_rules)} rule sets | "
-        f"Gemini={state.gemini_model} | Reranker={'loaded' if state.reranker_loaded else 'lazy'}",
+        f"{len(state.programme_rules)} rule sets | CORS={CORS_ORIGINS} | "
+        f"RateLimit={RATE_LIMIT_PER_MIN}/min | Gemini={state.gemini_model}",
         flush=True,
     )
 
@@ -253,9 +296,9 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=CORS_ORIGINS,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type", "Authorization"],
 )
 
 
@@ -311,11 +354,11 @@ class UsageInfo(BaseModel):
 class PrecheckRequest(BaseModel):
     """Unified student profile for deterministic multi-university pre-checks."""
 
-    degree_country: str = Field(default="India")
+    degree_country: str = Field(default="India", max_length=100)
     citizenship_eu_eea: bool = Field(default=False)
     is_bildungsinlaender: bool = Field(default=False)
     degree_from_ehea_ch_uk: bool = Field(default=False)
-    gpa_and_class_rank: float | None = Field(default=None)
+    gpa_and_class_rank: float | None = Field(default=None, ge=0.0, le=100.0)
     gpa_and_class_rank_converted: bool = Field(default=False)
     ielts_score: float | None = Field(default=None, ge=0.0, le=9.0)
     toefl_ibt_score: float | None = Field(default=None, ge=0.0, le=120.0)
@@ -392,7 +435,7 @@ def list_programmes() -> dict[str, Any]:
     }
 
 
-@app.post("/precheck")
+@app.post("/precheck", dependencies=[Depends(enforce_rate_limit)])
 def run_admission_precheck(payload: PrecheckRequest) -> dict[str, Any]:
     """Run deterministic Python admission pre-checks across all loaded universities."""
     if not state.programme_rules:
@@ -423,7 +466,7 @@ def list_sources() -> dict[str, Any]:
     }
 
 
-@app.post("/ask", response_model=AskResponse)
+@app.post("/ask", response_model=AskResponse, dependencies=[Depends(enforce_rate_limit)])
 async def ask_question(payload: AskRequest) -> AskResponse:
     """Resolve optional follow-ups, retrieve chunks (with optional filter), generate & verify."""
     if state.retriever is None or state.genai_client is None:
